@@ -139,10 +139,5 @@
   1. Ед. число
   2. Мн. число
   3. Название в интерфейсе
-  4. Описание[^1]
-* [deepdungeonflooreffectui](https://host6450.hnt.ru/projects/ffxiv-translation/deepdungeonflooreffectui/) - Глубокие подземелья: Эффекты этажа / Аура[^deepdungeonflooreffectui]
-
-***
-[^1]: test
-[^deepdungeonflooreffectui]:
-  Ещё не переводилось, но мне нравится французское название.
+  4. Описание
+* [deepdungeonflooreffectui](https://host6450.hnt.ru/projects/ffxiv-translation/deepdungeonflooreffectui/) - Глубокие подземелья: Эффекты этажа / Аура (ещё не переводилось, но мне нравится французское название)
