@@ -129,7 +129,7 @@
 * [crafttype](https://host6450.hnt.ru/projects/ffxiv-translation/crafttype/) - Ремесло: Типы
 * [creditcast](https://host6450.hnt.ru/projects/ffxiv-translation/creditcast/) - Титры, не трогаем
 * [creditlisttext](https://host6450.hnt.ru/projects/ffxiv-translation/creditlisttext/) - Ещё титры, не трогает
-* [customtalk](https://host6450.hnt.ru/projects/ffxiv-translation/customtalk/) - Строки вариантов ответа NPC. Миллион столбцов, вроде интересует только третий с конца, содержащий непосредственно строку варианта ответа
+* [customtalk](https://host6450.hnt.ru/projects/ffxiv-translation/customtalk/) - Строки вариантов ответа NPC: Без единой тематики. Миллион столбцов, вроде интересует только третий с конца, содержащий непосредственно строку варианта ответа
 * [cutscenename](https://host6450.hnt.ru/projects/ffxiv-translation/cutscenename/) - Пустой файл
 * [dawnmemberuiparam](https://host6450.hnt.ru/projects/ffxiv-translation/dawnmemberuiparam/) - Система Напарников / Trust: Названия профессий
   1. Непосредственно перевод
@@ -155,11 +155,11 @@
   1. Первая страница
   2. Вторая страница или `0`
   3. Третья страница или `0`
-* [description](https://host6450.hnt.ru/projects/ffxiv-translation/description/) - Похоже на заголовки окон
+* [description](https://host6450.hnt.ru/projects/ffxiv-translation/description/) - Заголовки окон, описанных в descriptionstring
   1. Заголовок шрифтом по умолчанию
   2. Заголовок шрифтом без кириллицы
-  3. Не используется, в японском - комментарий
-* [descriptionstandalonetransient](https://host6450.hnt.ru/projects/ffxiv-translation/descriptionstandalonetransient/) - ??? Ещё заголовки окон?
+  3. Не используется (в японском - комментарий)
+* [descriptionstandalonetransient](https://host6450.hnt.ru/projects/ffxiv-translation/descriptionstandalonetransient/) - Ещё заголовки окон, описанных в descriptionstring
   1. Заголовок шрифтом без кириллицы
   2. Заголовок шрифтом по умолчанию (это поле ещё используется во французском и немецком в 0х00000002 - может, мало места?)
 * [descriptionstring](https://host6450.hnt.ru/projects/ffxiv-translation/descriptionstring/) - Строки различных окон помощи и не только, единая тематика отсутствует. В этом файле содержится следующее:
@@ -174,4 +174,30 @@
   * Помощь по Южному фронту Бозйи / Bozjan Southern Front
   * Помощь по Затерянным действиям
   * Помощь по турнирам Тройного Трио / Triple Triad
-* 
+* [disposalshop](https://host6450.hnt.ru/projects/ffxiv-translation/disposalshop/) - Обмен валюты, предметов из Диадемы 1.0 и Записок Бозйи / Bozjan Field Notes: Строки вариантов ответа NPC
+* [disposalshopfiltertype](https://host6450.hnt.ru/projects/ffxiv-translation/disposalshopfiltertype/) - Обмен валюты, предметов из Диадемы 1.0 и Записок Бозйи / Bozjan Field Notes: Фильтры
+* [dpschallenge](https://host6450.hnt.ru/projects/ffxiv-translation/dpschallenge/) - Камень, Небо, Море / Stone, Sea, Sky
+  1. Название
+  2. Описание
+* [emjaddon](https://host6450.hnt.ru/projects/ffxiv-translation/emjaddon/) - Маджонг
+* [emote](https://host6450.hnt.ru/projects/ffxiv-translation/emote/) - Эмоции: Названия
+* [emotecategory](https://host6450.hnt.ru/projects/ffxiv-translation/emotecategory/) - Эмоции: Категории
+* [emotetransient](https://host6450.hnt.ru/projects/ffxiv-translation/emotetransient) - Эмоции: Описания - Неактуально, не трогаем
+* [enpcresident](https://host6450.hnt.ru/projects/ffxiv-translation/enpcresident/) - Имена _всех_ дружеских NPC
+  1. Ед. число (отображается над головами)
+  2. Мн. число
+  3. Титул (отображается под именем, если есть)
+* [eobjname](https://host6450.hnt.ru/projects/ffxiv-translation/eobjname/) - Названия большинства объектов на поле
+  1. Ед. число (отображается над объектами в поле)
+  2. Мн. число
+* [error](https://host6450.hnt.ru/projects/ffxiv-translation/error/) - Сообщения ошибок клиента игры
+* [eurekaaetheritem](https://host6450.hnt.ru/projects/ffxiv-translation/eurekaaetheritem/) - Эврика / Eureka: Предметы - Названия
+* [eurekamagiciteitemtype](https://host6450.hnt.ru/projects/ffxiv-translation/eurekamagiciteitemtype/) - Эврика / Eureka: Магицит - Типы
+* [eventaction](https://host6450.hnt.ru/projects/ffxiv-translation/eventaction/) - Действия: Строка каста при взаимодействии с чем-либо
+* [eventitem](https://host6450.hnt.ru/projects/ffxiv-translation/eventitem/) - Ключевые предметы
+  1. Ед. число
+  2. Мн. число
+  3. Название в интерфейсе
+* [eventitemcategory](https://host6450.hnt.ru/projects/ffxiv-translation/eventitemcategory/) - Ключевые предметы: Категории
+* [eventitemhelp](https://host6450.hnt.ru/projects/ffxiv-translation/eventitemhelp/) - Ключевые предметы: Описания
+* [eventvfx](https://host6450.hnt.ru/projects/ffxiv-translation/eventvfx/) - Групповое позирование: Названия визуальных эффектов
