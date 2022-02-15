@@ -95,7 +95,7 @@
 * [companycraftdraftcategory](https://host6450.hnt.ru/projects/ffxiv-translation/companycraftdraftcategory/) - Вольная компания / Free company - Мастерская: Прототипы - Категории
 * [companycraftmanufactorystate](https://host6450.hnt.ru/projects/ffxiv-translation/companycraftmanufactorystate/) - Вольная компания / Free company - Мастерская: Состояние производства
 * [companycrafttype](https://host6450.hnt.ru/projects/ffxiv-translation/companycrafttype/) - Вольная компания / Free commpany - Мастерская: Прототипы - Тип
-* [completejournal](https://host6450.hnt.ru/projects/ffxiv-translation/completejournal/) - Названия квестов и зон? Непонятно, где используется
+* [completejournal](https://host6450.hnt.ru/projects/ffxiv-translation/completejournal/) - ??? Названия квестов и зон? Непонятно, где используется
 * [completion](https://host6450.hnt.ru/projects/ffxiv-translation/completion/) - Чат: Автозавершение
   1. Строка
   2. Строка напротив названий категорий, `-` напротив обычных строк - Изменять только строки напротив названий категорий
@@ -140,4 +140,38 @@
   2. Мн. число
   3. Название в интерфейсе
   4. Описание
-* [deepdungeonflooreffectui](https://host6450.hnt.ru/projects/ffxiv-translation/deepdungeonflooreffectui/) - Глубокие подземелья: Эффекты этажа / Аура (ещё не переводилось, но мне нравится французское название)
+* [deepdungeonflooreffectui](https://host6450.hnt.ru/projects/ffxiv-translation/deepdungeonflooreffectui/) - Глубокие подземелья: Эффекты этажа / Аура (ещё не переводилось, но мне понравилось французское название)
+* [deepdungeonitem](https://host6450.hnt.ru/projects/ffxiv-translation/deepdungeonitem/) - Глубокие подземелья: Предметы
+  1. Ед. число
+  2. Мн. число
+  3. Название в интерфейсе
+  4. Описание
+* [deepdungeonmagicstone](https://host6450.hnt.ru/projects/ffxiv-translation/deepdungeonmagicstone/) - Глубокие подземелья: Magicite
+  1. Ед. число
+  2. Мн. число
+  3. Название в интерфейсе
+  4. Описание
+* [defaulttalk](https://host6450.hnt.ru/projects/ffxiv-translation/defaulttalk/) - Внесюжетные реплики NPC при разговоре с ними
+  1. Первая страница
+  2. Вторая страница или `0`
+  3. Третья страница или `0`
+* [description](https://host6450.hnt.ru/projects/ffxiv-translation/description/) - Похоже на заголовки окон
+  1. Заголовок шрифтом по умолчанию
+  2. Заголовок шрифтом без кириллицы
+  3. Не используется, в японском - комментарий
+* [descriptionstandalonetransient](https://host6450.hnt.ru/projects/ffxiv-translation/descriptionstandalonetransient/) - ??? Ещё заголовки окон?
+  1. Заголовок шрифтом без кириллицы
+  2. Заголовок шрифтом по умолчанию (это поле ещё используется во французском и немецком в 0х00000002 - может, мало места?)
+* [descriptionstring](https://host6450.hnt.ru/projects/ffxiv-translation/descriptionstring/) - Строки различных окон помощи и не только, единая тематика отсутствует. В этом файле содержится следующее:
+  * Помощь по маджонгу
+  * Помощь по Rival Wings
+  * Помощь по системам жилой площади / housing
+  * Портативный архив / Portable Archive
+  * Помощь по Новой игре+
+  * Помощь по Передовой / Frontline
+  * Помощь по океанской рыбалке
+  * Помощь по Пустотам Фокса / Faux Hollows
+  * Помощь по Южному фронту Бозйи / Bozjan Southern Front
+  * Помощь по Затерянным действиям
+  * Помощь по турнирам Тройного Трио / Triple Triad
+* 
