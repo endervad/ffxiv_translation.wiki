@@ -8,7 +8,9 @@ Weblate is not affiliated with our activity in any way, shape, or form.
 (C) SQUARE ENIX CO., LTD. All Rights Reserved. FINAL FANTASY is a registered trademark of Square Enix Holdings Co., Ltd. All material used under license.
 
 **RU**:
+
 [Список файлов](https://github.com/endervad/ffxiv_translation/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BA%D0%B8-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%BE%D0%B2)
+
 **ВНИМАНИЕ!** В файлах содержатся спойлеры ко всему контенту игры, включая, возможно, и контент, который ещё официально не выпущен.
 Принимая участие в переводе на Ваш язык, Вы соглашаетесь, что Ваш перевод может оказаться лицензированным и перейти во владение SQUARE ENIX в соответствие с [Лицензией об использовании материалов FINAL FANTASY XIV](https://support.eu.square-enix.com/rule.php?id=5383&la=2&tag=authc).
 Этот сайт содержит в себе извлечённый контент из FINAL FANTASY XIV, который является интеллектуальной собственностью SQUARE ENIX.
