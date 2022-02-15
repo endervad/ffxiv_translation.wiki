@@ -2,7 +2,7 @@
 
 **WARNING!** There are spoilers everywhere for all of the current content and maybe future content.
 
-By participating in translation to your language you agree that your translation may be licensed and become property of Square Enix according to [FINAL FANTASY XIV Material Usage License](https://support.eu.square-enix.com/rule.php?id=5383&la=2&tag=authc).
+By participating in translation to your language you agree that your translation may be licensed and become property of SQUARE ENIX according to [FINAL FANTASY XIV Material Usage License](https://support.eu.square-enix.com/rule.php?id=5383&la=2&tag=authc).
 
 Web site https://host6450.hnt.ru contains extracted content from FINAL FANTASY XIV which is an intellectual property of SQUARE ENIX.
 
