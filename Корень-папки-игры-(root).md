@@ -201,3 +201,15 @@
 * [eventitemcategory](https://host6450.hnt.ru/projects/ffxiv-translation/eventitemcategory/) - Ключевые предметы: Категории
 * [eventitemhelp](https://host6450.hnt.ru/projects/ffxiv-translation/eventitemhelp/) - Ключевые предметы: Описания
 * [eventvfx](https://host6450.hnt.ru/projects/ffxiv-translation/eventvfx/) - Групповое позирование: Названия визуальных эффектов
+* [extracommand](https://host6450.hnt.ru/projects/ffxiv-translation/extracommand/) - Действия категории Extra
+  1. Название
+  2. Описание
+* [exversion](https://host6450.hnt.ru/projects/ffxiv-translation/exversion/) - Названия дополнений, очевидно не трогаем
+* [fashioncheckthemecategory](https://host6450.hnt.ru/projects/ffxiv-translation/fashioncheckthemecategory/) - Модный приговор / Fashion Report: Категории вещей
+* [fashioncheckweeklytheme](https://host6450.hnt.ru/projects/ffxiv-translation/fashioncheckweeklytheme/) - Модный приговор / Fashion Report: Названия тем
+* [fate](https://host6450.hnt.ru/projects/ffxiv-translation/fate/) - FATE
+  1. Название
+  2. Описание
+  3. Текст прогресса задания FATE'а
+  4. ???
+  5. ???
