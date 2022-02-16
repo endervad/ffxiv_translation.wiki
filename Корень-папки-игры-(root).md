@@ -200,7 +200,7 @@
   3. Название в интерфейсе
 * [eventitemcategory](https://host6450.hnt.ru/projects/ffxiv-translation/eventitemcategory/) - Ключевые предметы: Категории
 * [eventitemhelp](https://host6450.hnt.ru/projects/ffxiv-translation/eventitemhelp/) - Ключевые предметы: Описания
-* [eventvfx](https://host6450.hnt.ru/projects/ffxiv-translation/eventvfx/) - Групповое позирование: Названия визуальных эффектов
+* [eventvfx](https://host6450.hnt.ru/projects/ffxiv-translation/eventvfx/) - Групповое позирование: Названия экранных эффектов
 * [extracommand](https://host6450.hnt.ru/projects/ffxiv-translation/extracommand/) - Действия категории Extra
   1. Название
   2. Описание
