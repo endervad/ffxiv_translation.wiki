@@ -10,7 +10,7 @@
 * [actiontransient](https://host6450.hnt.ru/projects/ffxiv-translation/actiontransient/) - Действия: Описания
 * [actioncomboroute](https://host6450.hnt.ru/projects/ffxiv-translation/actioncomboroute/) - Комбо: Названия
 * [actioncomboroutetransient](https://host6450.hnt.ru/projects/ffxiv-translation/actioncomboroutetransient/) - Комбо: Описания
-* [addon](https://host6450.hnt.ru/projects/ffxiv-translation/addon/) - Почти весь интерфейс
+* [addon](https://host6450.hnt.ru/projects/ffxiv-translation/addon/) - Интерфейс: Сама игра после входа + окна настроек. Практически весь интерфейс находится именно здесь.
 >Внимание! В этом файле присутствуют строки, которые рисуются шрифтами без кириллицы. Подробнее тут: _(placeholder)_
 * [addontransient](https://host6450.hnt.ru/projects/ffxiv-translation/addontransient/) - Подсказки управления для геймпадов + Некоторые длинные тексты помощи и не только
 * [adventure](https://host6450.hnt.ru/projects/ffxiv-translation/adventure/) - ???
@@ -37,7 +37,7 @@
   2. Второй набор столбцов - английский
   3. Третий набор столбцов - немецкий
   4. Четвёртый набор столбцов - французский
-* [balloon](https://host6450.hnt.ru/projects/ffxiv-translation/balloon/) - Всплывающие облачка с репликами NPC (_все и отовсюду_)
+* [balloon](https://host6450.hnt.ru/projects/ffxiv-translation/balloon/) - Всплывающие облачка с репликами NPC (**все и отовсюду**)
 * [baseparam](https://host6450.hnt.ru/projects/ffxiv-translation/baseparam/) - Атрибуты
   1. Название
   2. Описание (при наведении курсора на название атрибута в окне Персонаж)
@@ -48,7 +48,7 @@
 * [beastreputationrank](https://host6450.hnt.ru/projects/ffxiv-translation/beastreputationrank/) - Дикие племена / Beast tribes: Уровень отношений
   1. Название после завершения цепочек квестов диких племён
   2. Название до завершения цепочек квестов диких племён
-* [bgcarmyaction](https://host6450.hnt.ru/projects/ffxiv-translation/bgcarmyaction/) - Великая Компании / Grand Company - Отряд: Приказы - Названия
+* [bgcarmyaction](https://host6450.hnt.ru/projects/ffxiv-translation/bgcarmyaction/) - Великие Компании / Grand Companies - Отряд: Приказы - Названия
 * [bgcarmyactiontransient](https://host6450.hnt.ru/projects/ffxiv-translation/bgcarmyactiontransient/) - Отряд Великой Компании / Grand Company: Приказы - Описания
 * [bnpcname](https://host6450.hnt.ru/projects/ffxiv-translation/bnpcname/) - Имена _всех_ вражеских NPC
 * [buddyaction](https://host6450.hnt.ru/projects/ffxiv-translation/buddyaction/) - Чокобо: Команды
@@ -166,7 +166,7 @@
   * Помощь по маджонгу
   * Помощь по Rival Wings
   * Помощь по системам жилой площади / housing
-  * Портативный архив / Portable Archive
+  * Портативный архив / Portable Archive из Коллекции
   * Помощь по Новой игре+
   * Помощь по Передовой / Frontline
   * Помощь по океанской рыбалке
@@ -201,7 +201,7 @@
 * [eventitemcategory](https://host6450.hnt.ru/projects/ffxiv-translation/eventitemcategory/) - Ключевые предметы: Категории
 * [eventitemhelp](https://host6450.hnt.ru/projects/ffxiv-translation/eventitemhelp/) - Ключевые предметы: Описания
 * [eventvfx](https://host6450.hnt.ru/projects/ffxiv-translation/eventvfx/) - Групповое позирование: Названия экранных эффектов
-* [extracommand](https://host6450.hnt.ru/projects/ffxiv-translation/extracommand/) - Действия категории Extra
+* [extracommand](https://host6450.hnt.ru/projects/ffxiv-translation/extracommand/) - Действия: категория Extra
   1. Название
   2. Описание
 * [exversion](https://host6450.hnt.ru/projects/ffxiv-translation/exversion/) - Названия дополнений, очевидно не трогаем
@@ -213,3 +213,74 @@
   3. Текст прогресса задания FATE'а
   4. ???
   5. ???
+* [fieldmarker](https://host6450.hnt.ru/projects/ffxiv-translation/fieldmarker/) - Названия меток в бою
+* [furniturecatalogcategory](https://host6450.hnt.ru/projects/ffxiv-translation/furniturecatalogcategory/) - Жилая площадь / Housing: Названия категорий в каталоге домашней мебели
+* [gatheringcondition](https://host6450.hnt.ru/projects/ffxiv-translation/gatheringcondition/) - Собирательство: Строки условий получения бонуса
+* [gatheringpointbonustype](https://host6450.hnt.ru/projects/ffxiv-translation/gatheringpointbonustype/) - Собирательство: Строки непосредственно бонусов
+* [gatheringpointname](https://host6450.hnt.ru/projects/ffxiv-translation/gatheringpointname/) - Собирательство: Названия точек собирательства
+  1. Ед. число (отображается над точками в поле)
+  2. Мн. число
+
+Далее идут несколько файлов со званиями в Великих Компаниях / Grand Companies. Они имеют одинаковую структуру, указанную ниже после ссылок.
+* [gcrankgridaniamaletext](https://host6450.hnt.ru/projects/ffxiv-translation/gcrankgridaniamaletext/) Орден Двойного Змея / Order of the Twin Adder: Мужские звания
+* [gcrankgridaniafemaletext](https://host6450.hnt.ru/projects/ffxiv-translation/gcrankgridaniafemaletext/) - Орден Двойного Змея / Order of the Twin Adder: Женские звания
+* [gcranklimsamaletext](https://host6450.hnt.ru/projects/ffxiv-translation/gcranklimsamaletext/) - Водоворот / Maelstrom: Мужские звания
+* [gcranklimsafemaletext](https://host6450.hnt.ru/projects/ffxiv-translation/gcranklimsafemaletext/) - Водоворот / Maelstrom: Женские звания
+* [gcrankuldahmaletext](https://host6450.hnt.ru/projects/ffxiv-translation/gcrankuldahmaletext/) - Бессмертное Пламя / Immortal Flames: Мужские звания
+* [gcrankuldahfemaletext](https://host6450.hnt.ru/projects/ffxiv-translation/gcrankuldahfemaletext/) - Бессмертное Пламя / Immortal Flames: Женские звания
+  1. Ед. число (и везде используется; FR: краткое название)
+  2. Мн. число
+  3. Сокращение (предположительно как минимум для использования в обращении к игроку)
+  4. Не используем (FR: полное название; DE: здесь повторяется ед. число)
+
+* [gcshopitemcategory](https://host6450.hnt.ru/projects/ffxiv-translation/gcshopitemcategory/) - Великие Компании / Grand Companies: Названия категорий предметов, продаваемые за печати Компаний / GC seals.
+* [generalaction](https://host6450.hnt.ru/projects/ffxiv-translation/generalaction/) - Действия: категория General
+* [gilshop](https://host6450.hnt.ru/projects/ffxiv-translation/gilshop/) - Магазины: Названия категорий продаваемых предметов
+* [goldsaucerarcademachine](https://host6450.hnt.ru/projects/ffxiv-translation/goldsaucerarcademachine/) - Золотое Блюдце / Gold Saucer: Строки аркадных машин во время игры в них
+  1. Название машины
+  2. Описание + условия игры
+  3. Инструкция
+  4. Прогресс
+* [goldsaucertalk](https://host6450.hnt.ru/projects/ffxiv-translation/goldsaucertalk/) - Золотое Блюдце / Gold Saucer: Реплики NPC, системные сообщения/обучение, диалоговые окна с вариантами ответов. Колонки зависят от того, чем является строка.
+
+Если это реплики/сообщения, то:
+  1. Реплика/сообщение
+  2. Все остальные не используются
+
+Если это диалоговое окно, то:
+  1. Заголовок (как правило вопрос игроку)
+  2. Все остальные - варианты ответа
+* [goldsaucertextdata](https://host6450.hnt.ru/projects/ffxiv-translation/goldsaucertextdata/) - Золотое Блюдце / Gold Saucer: Просто различные строки без конкретной тематики
+* [grandcompany](https://host6450.hnt.ru/projects/ffxiv-translation/grandcompany/) - Великие Компании / Grand Companies: Названия
+  1. Ед. число, используется везде
+  2. Не используется никаким языком
+  3. FR и DE: Название с предлогом/артиклем
+* [groupposeframe](https://host6450.hnt.ru/projects/ffxiv-translation/groupposeframe/) - Групповое позирование: Названия рамок
+  1. Название
+  2. ID (не трогать)
+* [housingunplacement](https://host6450.hnt.ru/projects/ffxiv-translation/housingunplacement/) - Жилая площадь / Housing: Вопросы игроку о том, уверен ли он убрать что-либо
+* [howtopage](https://host6450.hnt.ru/projects/ffxiv-translation/howtopage/) - Быстрая помощь: Текст страниц. Предположительно каждая колонка является номером страницы, но это не точно, так как в игре есть некоторые туториалы с 5-ю страницами. Какие-то строки повторяются, потому при изменении строки лучше найти, есть ли такая же, и изменить её тоже.
+* [hud](https://host6450.hnt.ru/projects/ffxiv-translation/hud/) - Интерфейс: Названия элементов интерфейса
+  1. Название (несмотря на существование аж двух ID, в макросах ссылаются именно на это название. Потому, меняя название интерфейса, мы кому-то гарантированно ломаем макрос :) )
+  2. ID?
+  3. Ещё ID?
+* [instancecontenttextdata](https://host6450.hnt.ru/projects/ffxiv-translation/instancecontenttextdata/) - Миссии: Строки **всех** миссий игры. Неизвестно, включены ли одиночные квестовые схватки. Виды строк (не колонки):
+  1. Цели миссии, отображающиеся под "Информацией о миссии"
+  2. Строки прогресса миссии, отображающиеся под "Информацией о миссии"
+  3. Фразы NPC во время миссий - как союзных, так и вражеских. Не путать с маленькими облачками над головами NPC - это в [balloon](https://host6450.hnt.ru/projects/ffxiv-translation/balloon/)
+* [item](https://host6450.hnt.ru/projects/ffxiv-translation/item/) - Предметы
+  1. Ед. число
+  2. Мн. число
+  3. Описание
+  4. Название в интерфейсе
+* [itemsearchcategory](https://host6450.hnt.ru/projects/ffxiv-translation/itemsearchcategory/) - Предметы: Названия их категорий при поиске
+* [itemuicategory](https://host6450.hnt.ru/projects/ffxiv-translation/itemuicategory/) - Предметы: Названия их категорий (в окне предмета под его иконкой)
+* [lobby](https://host6450.hnt.ru/projects/ffxiv-translation/lobby/) - Интерфейс: Главный экран, выбор и редактор персонажа. Колонки не имеют чёткой тематики
+>Внимание! В этом файле присутствуют строки, которые рисуются шрифтами без кириллицы. Подробнее тут: _(placeholder)_
+* [logmessage](https://host6450.hnt.ru/projects/ffxiv-translation/logmessage/) - Интерфейс: **Все** системные сообщения в чате + всплывающие информационные сообщения (на тёмном фоне посередине экрана) и сообщения ошибок (красным текстом в верхней части экрана)
+* [maincommand](https://host6450.hnt.ru/projects/ffxiv-translation/maincommand/) - Действия / Интерфейс: Категория Main Commands + (Клавиатура + мышь) Пункты меню в системном меню из 7 кружочков + (Геймпад) Пункты в полноэкранном системном меню. Также в полноэкранном меню видно описание текущего выделенного пункта.
+  1. Название
+  2. Описание
+* [maincommandcategory](https://host6450.hnt.ru/projects/ffxiv-translation/maincommandcategory/) - Действия / Интерфейс: Названия подкатегорий в категории Main Commands + (Клавиатура + мышь) Названия 7 кружочков + (Геймпад) Названия колонок в полноэкранном системном меню
+* [mcguffinuidata](https://host6450.hnt.ru/projects/ffxiv-translation/mcguffinuidata/) - Коллекция: Названия предметов
+* [monsternote](https://host6450.hnt.ru/projects/ffxiv-translation/monsternote/) - Охотничий журнал / Hunting Log: Названия записей
