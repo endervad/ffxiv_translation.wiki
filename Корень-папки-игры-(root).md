@@ -18,9 +18,11 @@
    1. Ед. число
    2. Мн. число
    3. Предположительно идентификатор для игры, **не трогать**.
-* [airshipexplorationlog](https://host6450.hnt.ru/projects/ffxiv-translation/airshipexplorationlog/) - Вольная компания / Free company - Мастерская - Воздушное судно: Строки отчёта после путешествия
-* [airshipexplorationparamtype](https://host6450.hnt.ru/projects/ffxiv-translation/airshipexplorationparamtype/) - Вольная компания / Free company - Мастерская - Воздушное судно: Названия параметров (неизвестно, где именно используются, т.к. они вообще в интерфейсе задаются в [addon](https://host6450.hnt.ru/projects/ffxiv-translation/addon/))
-* [airshipexplorationpoint](https://host6450.hnt.ru/projects/ffxiv-translation/airshipexplorationpoint/) - Вольная компания / Free company - Мастерская - Воздушное судно: Названия точек для путешествий
+* [airshipexplorationlog](https://host6450.hnt.ru/projects/ffxiv-translation/airshipexplorationlog/) - Вольная компания / Free company - Воздушное судно: Строки отчёта после исследования
+* [airshipexplorationparamtype](https://host6450.hnt.ru/projects/ffxiv-translation/airshipexplorationparamtype/) - Вольная компания / Free company - Воздушное судно: Названия параметров
+* [airshipexplorationpoint](https://host6450.hnt.ru/projects/ffxiv-translation/airshipexplorationpoint/) - Вольная компания / Free company - Воздушное судно: Точки исследований
+  1. Полное название
+  2. Краткое название
 * [animaweapon5param](https://host6450.hnt.ru/projects/ffxiv-translation/animaweapon5param/) - Оружие Anima (Реликт HW): Названия параметров улучшения
 * [animaweapon5patterngroup](https://host6450.hnt.ru/projects/ffxiv-translation/animaweapon5patterngroup/) - Оружие Anima (Реликт HW): Названия способов обмена предметов на кристальный песок / crystal sand в соответствующем окне
 * [animaweapon5spirittalkparam](https://host6450.hnt.ru/projects/ffxiv-translation/animaweapon5spirittalkparam/) - Оружие Anima (Реликт HW): Фразы Anima в процессе сбора aetheric density
@@ -312,8 +314,8 @@
   1. Ед. число (используется как название)
   2. Мн. число
 * [ornamenttransient](https://host6450.hnt.ru/projects/ffxiv-translation/ornamenttransient/) - Аксессуары (моды): Описания действия (при наведении курсора на иконку)
-* [partycontenttextdata](https://host6450.hnt.ru/projects/ffxiv-translation/partycontenttextdata/) - Диадема 1.0: Различный текст
-* [partycontenttransient](https://host6450.hnt.ru/projects/ffxiv-translation/partycontenttransient/) - Диадема 1.0: Описания миссий
+* [partycontenttextdata](https://host6450.hnt.ru/projects/ffxiv-translation/partycontenttextdata/) - Диадема 1.0 (Убрано из игры)
+* [partycontenttransient](https://host6450.hnt.ru/projects/ffxiv-translation/partycontenttransient/) - Диадема 1.0 (Убрано из игры)
 * [perform](https://host6450.hnt.ru/projects/ffxiv-translation/perform/) - Выступление
   1. Названия инструментов
   2. ID инструмента - Не трогать
@@ -332,3 +334,76 @@
 >* Передаётся переменная E802, принимающее значение от 1 до 3 (в зависимости от языка?)
 >* Во французском 3 варианта, в немецком - 2
 >* Понимание, можем ли мы это использовать, отсутствует. Нужны знатоки французского/немецкого
+* [prehandler](https://host6450.hnt.ru/projects/ffxiv-translation/prehandler/) - Пустой файл
+* [publiccontent](https://host6450.hnt.ru/projects/ffxiv-translation/publiccontent/) - "Публичный контент": Названия
+* [publiccontenttextdata](https://host6450.hnt.ru/projects/ffxiv-translation/publiccontenttextdata/) - "Публичный контент": Различный текст
+  * Церемония Вечных Уз / Ceremony of Eternal Bonding
+  * Южный фронт Бозйи / Bozjan Southern Front
+  * Золотое Блюдце / Gold Saucer: Leap of Faith (?)
+* [pvpranktransient](https://host6450.hnt.ru/projects/ffxiv-translation/pvpranktransient/) - PvP: Ранги
+  1. Водоворот / Maelstrom: Мужское
+  2. Орден Двойного Змея / Order of the Twin Adder: Мужское
+  3. Бессметрное Пламя / Immortal Flames: Мужское
+  4. Водоворот / Maelstrom: Женское
+  5. Орден Двойного Змея / Order of the Twin Adder: Женское
+  6. Бессметрное Пламя / Immortal Flames: Женское
+* [pvpselecttrait](https://host6450.hnt.ru/projects/ffxiv-translation/pvpselecttrait/) - PvP: Пассивные навыки - Названия (Убрано из игры)
+* [pvpselecttraittransient](https://host6450.hnt.ru/projects/ffxiv-translation/pvpselecttraittransient/) - PvP: Пассивные навыки - Описания (Убрано из игры)
+* [qte](https://host6450.hnt.ru/projects/ffxiv-translation/qte/) - Quick Time Event'ы
+  1. Действие
+  2. Подсказка
+
+  iii-v. ID звуковых эффектов - Не трогать
+* [quest](https://host6450.hnt.ru/projects/ffxiv-translation/quest/) - Квесты
+  1. Название
+
+  ii-???. Различные ID, которые не трогаем
+
+  Последний столбец - ID квеста. Файл интересующего квеста будет иметь в названии этот ID.
+* [questredochapterui](https://host6450.hnt.ru/projects/ffxiv-translation/questredochapterui/) - Новая игра+
+  1. Название
+  2. Номер части, если есть
+  3. Описание
+* [questredochapteruicategory](https://host6450.hnt.ru/projects/ffxiv-translation/questredochapteruicategory/) - Новая игра+: Названия категорий
+* [questredochapteruitab](https://host6450.hnt.ru/projects/ffxiv-translation/questredochapteruitab/) - Новая игра+: Названия вкладок
+* [questrewardother[(https://host6450.hnt.ru/projects/ffxiv-translation/questrewardother/) - Квесты: Названия других наград (?)
+* [quickchat](https://host6450.hnt.ru/projects/ffxiv-translation/quickchat/) - PvP: Быстрый чат - Текст сообщений
+* [quickchattransient](https://host6450.hnt.ru/projects/ffxiv-translation/quickchattransient/) - PvP: Быстрый чат - Описания (при наведении курсора на иконку)
+* [race](https://host6450.hnt.ru/projects/ffxiv-translation/race/) - Раса
+  1. Мужской пол
+  2. Женский пол
+* [racingchocoboname](https://host6450.hnt.ru/projects/ffxiv-translation/racingchocoboname/) - Гонки на чокобо: Клички чокобо
+>Не трогаем, т.к. у всех языков одинаково.
+* [racingchocobonamecategory](https://host6450.hnt.ru/projects/ffxiv-translation/racingchocobonamecategory/) - Гонки на чокобо: Названия категорий кличек чокобо
+* [racingchocoboparam](https://host6450.hnt.ru/projects/ffxiv-translation/racingchocoboparam/) - Гонки на чокобо: Названия атрибутов гоночного чокобо
+* [relic6magicite](https://host6450.hnt.ru/projects/ffxiv-translation/relic6magicite/) - Оружие Zodiac (Реликт ARR): Этап Zodiac Zeta - Пробуждение Mahatma
+  1. Название Махатмы
+  2. Название чувства Махатмы
+* [relicnotecategory](https://host6450.hnt.ru/projects/ffxiv-translation/relicnotecategory/) - Оружие Zodiac (Реликт ARR): Названия категорий задач (скорее всего в книжках "Trials of the Braves")
+* [retainertaskrandom](https://host6450.hnt.ru/projects/ffxiv-translation/retainertaskrandom/) - Слуги / Retainer'ы: Названия странствий
+* [rideshootingtextdata](https://host6450.hnt.ru/projects/ffxiv-translation/rideshootingtextdata/) - Золотое Блюдце / Gold Saucer - Мини-игра "Air Force One": Текст и реплики внутри мини-игры
+* [scenariotype](https://host6450.hnt.ru/projects/ffxiv-translation/scenariotype/) - ???
+* [secretrecipebook](https://host6450.hnt.ru/projects/ffxiv-translation/secretrecipebook/) - Ремесло: Названия книг рецептов
+* [skyisland2mission](https://host6450.hnt.ru/projects/ffxiv-translation/skyisland2mission/) - Диадема 1.0 (Убрано из игры)
+* [skyisland2missiondetail](https://host6450.hnt.ru/projects/ffxiv-translation/skyisland2missiondetail/) - Диадема 1.0 (Убрано из игры)
+* [snipe](https://host6450.hnt.ru/projects/ffxiv-translation/snipe/) - Квесты: Мини-игры от первого лица с прицеливанием - Интерфейс + ID
+  1. TODO: Увидеть в игре и заполнить
+* [snipetalk](https://host6450.hnt.ru/projects/ffxiv-translation/snipetalk/) - Квесты: Мини-игры от первого лица с прицеливанием - Реплики
+  1. 1-я реплика
+  2. 2-я реплика
+  3. 3-я реплика
+* [snipetalkname](https://host6450.hnt.ru/projects/ffxiv-translation/snipetalkname/) - Квесты: Мини-игры от первого лица с прицеливанием - Имена, говорящих реплики
+* [spearfishingecology](https://host6450.hnt.ru/projects/ffxiv-translation/spearfishingecology/) - Рыбалка - Ловля Острогой: ???
+* [spearfishingitem](https://host6450.hnt.ru/projects/ffxiv-translation/spearfishingitem/) - Рыбалка - Ловля острогой: ???
+* [specialshop](https://host6450.hnt.ru/projects/ffxiv-translation/specialshop/) - Магазины: Названия категорий предметов, получаемые в обмен на валюту (не гил)
+* [specialshopitemcategory](https://host6450.hnt.ru/projects/ffxiv-translation/specialshopitemcategory/) - ??? (Не используется в игре)
+* [stain](https://host6450.hnt.ru/projects/ffxiv-translation/stain/) - Названия красок
+* [status](https://host6450.hnt.ru/projects/ffxiv-translation/status/) - Статус-эффекты
+  1. Название
+  2. Описание
+* [submarineexploration](https://host6450.hnt.ru/projects/ffxiv-translation/submarineexploration/) - Вольная компания / Free Company - Подводное судно: Точки исследований
+  1. Полное название
+  2. Краткое название
+* [submarineexplorationlog](https://host6450.hnt.ru/projects/ffxiv-translation/submarineexplorationlog/) - Вольная компания / Free Company - Подводное судно: Строки отчёта после исследования
+* [submarinemap](https://host6450.hnt.ru/projects/ffxiv-translation/submarinemap/) - Вольная компания / Free Company - Подводное судно: Названия карт
+* [submarinespeccategory](https://host6450.hnt.ru/projects/ffxiv-translation/submarinespeccategory/) - Вольная компания / Free Company - Подводное судно: Названия параметров
