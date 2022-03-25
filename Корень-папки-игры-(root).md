@@ -11,13 +11,13 @@
 * [actioncomboroute](https://host6450.hnt.ru/projects/ffxiv-translation/actioncomboroute/) - Комбо: Названия
 * [actioncomboroutetransient](https://host6450.hnt.ru/projects/ffxiv-translation/actioncomboroutetransient/) - Комбо: Описания
 * [addon](https://host6450.hnt.ru/projects/ffxiv-translation/addon/) - Интерфейс: Сама игра после входа + окна настроек. Практически весь интерфейс находится именно здесь.
->Внимание! В этом файле присутствуют строки, которые рисуются шрифтами без кириллицы. Подробнее тут: _(placeholder)_
+>**Внимание!** В этом файле присутствуют строки, которые рисуются шрифтами без кириллицы. Подробнее тут: _(placeholder)_
 * [addontransient](https://host6450.hnt.ru/projects/ffxiv-translation/addontransient/) - Подсказки управления для геймпадов + Некоторые длинные тексты помощи и не только
 * [adventure](https://host6450.hnt.ru/projects/ffxiv-translation/adventure/) - ???
 * [aetheryte](https://host6450.hnt.ru/projects/ffxiv-translation/aetheryte/) - Названия больших эфиритов в поселениях (не уверен) и маленьких в городах (эфирнет).
    1. Ед. число
    2. Мн. число
-   3. Предложительно идентификатор для игры, **не трогать**.
+   3. Предположительно идентификатор для игры, **не трогать**.
 * [airshipexplorationlog](https://host6450.hnt.ru/projects/ffxiv-translation/airshipexplorationlog/) - Вольная компания / Free company - Мастерская - Воздушное судно: Строки отчёта после путешествия
 * [airshipexplorationparamtype](https://host6450.hnt.ru/projects/ffxiv-translation/airshipexplorationparamtype/) - Вольная компания / Free company - Мастерская - Воздушное судно: Названия параметров (неизвестно, где именно используются, т.к. они вообще в интерфейсе задаются в [addon](https://host6450.hnt.ru/projects/ffxiv-translation/addon/))
 * [airshipexplorationpoint](https://host6450.hnt.ru/projects/ffxiv-translation/airshipexplorationpoint/) - Вольная компания / Free company - Мастерская - Воздушное судно: Названия точек для путешествий
@@ -276,11 +276,59 @@
 * [itemsearchcategory](https://host6450.hnt.ru/projects/ffxiv-translation/itemsearchcategory/) - Предметы: Названия их категорий при поиске
 * [itemuicategory](https://host6450.hnt.ru/projects/ffxiv-translation/itemuicategory/) - Предметы: Названия их категорий (в окне предмета под его иконкой)
 * [lobby](https://host6450.hnt.ru/projects/ffxiv-translation/lobby/) - Интерфейс: Главный экран, выбор и редактор персонажа. Колонки не имеют чёткой тематики
->Внимание! В этом файле присутствуют строки, которые рисуются шрифтами без кириллицы. Подробнее тут: _(placeholder)_
-* [logmessage](https://host6450.hnt.ru/projects/ffxiv-translation/logmessage/) - Интерфейс: **Все** системные сообщения в чате + всплывающие информационные сообщения (на тёмном фоне посередине экрана) и сообщения ошибок (красным текстом в верхней части экрана)
+>**Внимание!** В этом файле присутствуют строки, которые рисуются шрифтами без кириллицы. Подробнее тут: _(placeholder)_
+* [logmessage](https://host6450.hnt.ru/projects/ffxiv-translation/logmessage/) - Интерфейс
+  * **Все** системные сообщения в чате
+  * Всплывающие информационные сообщения (на тёмном фоне посередине экрана)
+  * Всплывающие сообщения ошибок (красным текстом в верхней части экрана)
 * [maincommand](https://host6450.hnt.ru/projects/ffxiv-translation/maincommand/) - Действия / Интерфейс: Категория Main Commands + (Клавиатура + мышь) Пункты меню в системном меню из 7 кружочков + (Геймпад) Пункты в полноэкранном системном меню. Также в полноэкранном меню видно описание текущего выделенного пункта.
   1. Название
   2. Описание
 * [maincommandcategory](https://host6450.hnt.ru/projects/ffxiv-translation/maincommandcategory/) - Действия / Интерфейс: Названия подкатегорий в категории Main Commands + (Клавиатура + мышь) Названия 7 кружочков + (Геймпад) Названия колонок в полноэкранном системном меню
 * [mcguffinuidata](https://host6450.hnt.ru/projects/ffxiv-translation/mcguffinuidata/) - Коллекция: Названия предметов
 * [monsternote](https://host6450.hnt.ru/projects/ffxiv-translation/monsternote/) - Охотничий журнал / Hunting Log: Названия записей
+* [mount](https://host6450.hnt.ru/projects/ffxiv-translation/mount/) - Транспорт
+  1. Ед. число (используется как название)
+  2. Мн. число
+
+  iii-v. ID звукового эффекта, не трогать
+* [mounttransient](https://host6450.hnt.ru/projects/ffxiv-translation/mounttransient/) - Транспорт
+  1. Описание действия призыва при наведении на иконку транспорта
+  2. Описание транспорта в Гиде транспорта
+  3. Всплывающее диалоговое облачко, появляющееся при наведении курсора на изображение транспорта в Гиде транспорта
+* [moviesubtitle](https://host6450.hnt.ru/projects/ffxiv-translation/moviesubtitle/) - Пустой файл
+* [moviesubtitle500](https://host6450.hnt.ru/projects/ffxiv-translation/moviesubtitle500/) - Пустой файл
+* [moviesubtitlevoyage](https://host6450.hnt.ru/projects/ffxiv-translation/moviesubtitlevoyage/) - Пустой файл
+* [notebookdivision](https://host6450.hnt.ru/projects/ffxiv-translation/notebookdivision/) - Ремесло: Названия разделов
+* [notebookdivisioncategory](https://host6450.hnt.ru/projects/ffxiv-translation/notebookdivisioncategory/) - Ремесло: Названия категорий разделов
+* [npcyell](https://host6450.hnt.ru/projects/ffxiv-translation/npcyell/) - Реплики NPC (ситуация неизвестна)
+* [onlinestatus](https://host6450.hnt.ru/projects/ffxiv-translation/onlinestatus/) - Статус игроков
+* [opencontentcandidatename](https://host6450.hnt.ru/projects/ffxiv-translation/opencontentcandidatename/) - Реплики игрока, ведущие к разблокировке контента Extreme/Экстремальной, Savage/Кошмарной и Ultimate/Запредельной сложности
+* [orchestrion](https://host6450.hnt.ru/projects/ffxiv-translation/orchestrion/) - Оркестрион
+  1. Название трека
+  2. Где найти свиток
+* [orchestrioncategory](https://host6450.hnt.ru/projects/ffxiv-translation/orchestrioncategory/) - Оркестрион: Категории треков
+* [ornament](https://host6450.hnt.ru/projects/ffxiv-translation/ornament/) - Аксессуары (моды)
+  1. Ед. число (используется как название)
+  2. Мн. число
+* [ornamenttransient](https://host6450.hnt.ru/projects/ffxiv-translation/ornamenttransient/) - Аксессуары (моды): Описания действия (при наведении курсора на иконку)
+* [partycontenttextdata](https://host6450.hnt.ru/projects/ffxiv-translation/partycontenttextdata/) - Диадема 1.0: Различный текст
+* [partycontenttransient](https://host6450.hnt.ru/projects/ffxiv-translation/partycontenttransient/) - Диадема 1.0: Описания миссий
+* [perform](https://host6450.hnt.ru/projects/ffxiv-translation/perform/) - Выступление
+  1. Названия инструментов
+  2. ID инструмента - Не трогать
+* [performtransient](https://host6450.hnt.ru/projects/ffxiv-translation/performtransient/) - Выступление: Описания действий (при наведении курсора на иконку)
+* [performguidescore](https://host6450.hnt.ru/projects/ffxiv-translation/performguidescore/) - Выступления: Названия партитур
+* [pet](https://host6450.hnt.ru/projects/ffxiv-translation/pet/) - Питомцы: Имена
+* [petaction](https://host6450.hnt.ru/projects/ffxiv-translation/petaction/) - Питомцы: Действия
+  1. Название
+  2. Описание
+* [petmirage](https://host6450.hnt.ru/projects/ffxiv-translation/petmirage/) - Питомцы: Названия обликов
+* [placename](https://host6450.hnt.ru/projects/ffxiv-translation/placename/) - Локации (**все**)
+  1. Им. падеж (используется как название)
+  2. Род. падеж (пойти в <место>)
+  3. Предлог + корректное склонение
+>* Третий столбец используется в немецком и французском. При этом у таких строк иногда второй столбец пустой
+>* Передаётся переменная E802, принимающее значение от 1 до 3 (в зависимости от языка?)
+>* Во французском 3 варианта, в немецком - 2
+>* Понимание, можем ли мы это использовать, отсутствует. Нужны знатоки французского/немецкого
