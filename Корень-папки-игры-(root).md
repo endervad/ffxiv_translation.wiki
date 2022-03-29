@@ -407,3 +407,15 @@
 * [submarineexplorationlog](https://host6450.hnt.ru/projects/ffxiv-translation/submarineexplorationlog/) - Вольная компания / Free Company - Подводное судно: Строки отчёта после исследования
 * [submarinemap](https://host6450.hnt.ru/projects/ffxiv-translation/submarinemap/) - Вольная компания / Free Company - Подводное судно: Названия карт
 * [submarinespeccategory](https://host6450.hnt.ru/projects/ffxiv-translation/submarinespeccategory/) - Вольная компания / Free Company - Подводное судно: Названия параметров
+* [textcommand](https://host6450.hnt.ru/projects/ffxiv-translation/textcommand/) - Текстовые команды
+  1. Описание
+  2. Вариант команды 1
+  3. Вариант команды 2
+  4. Вариант команды 3
+  5. Вариант команды 4
+* [textcommandparam](https://host6450.hnt.ru/projects/ffxiv-translation/textcommandparam/) - Текстовые команды: Параметры
+* [title](https://host6450.hnt.ru/projects/ffxiv-translation/title/) - Титул
+  1. Мужской
+  2. Женский
+* [tomestoneconvert](https://host6450.hnt.ru/projects/ffxiv-translation/tomestoneconvert/) - Строки перевода tomestones прошлого дополнения в tomestones of poetics
+* [topicselect](https://host6450.hnt.ru/projects/ffxiv-translation/topicselect/) - Обмен валюты на предметы: Названия обменов
