@@ -442,6 +442,7 @@
 * [weather](https://host6450.hnt.ru/projects/ffxiv-translation/weather/) - Погода
   1. Название
   2. Прилагательное
+
   iii-vi. Не используется
 * [weddingbgm](https://host6450.hnt.ru/projects/ffxiv-translation/weddingbgm/) - Церемония Вечных Уз / Ceremony of Eternal Bonding: Названия возможной фоновой музыки
 * [weeklybingotext](https://host6450.hnt.ru/projects/ffxiv-translation/weeklybingotext/) - Журнал Хлои / Wonderous Tails: Названия возможных миссий для выполнения
