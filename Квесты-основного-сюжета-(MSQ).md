@@ -461,7 +461,7 @@ Lyse Takes the Lead
 The Promise of a New Beginning
 A Haven for the Bold
 A Bargain Struck
-### Цепочка квестов от M'Naago
+### Цепочка квестов от M'naago
 A Friend of a Friend in Need
 Signed, Sealed, to Be Delivered
 Best Served with Cold Steel
@@ -582,16 +582,356 @@ The Legacy of Our Fathers
 The Measure of His Reach
 Stormblood
 ## 4.1 - The Legend Returns
+Arenvald's Adventure
+The Darkness Below
+The Mad King's Trove
+The Butcher's Blood
+Echoes of an Echo
+A Sultana's Strings
+A Sultana's Duty
+A Sultana's Resolve
+Securing the Saltery
+A Blissful Arrival
+Return of the Bull
 ## 4.2 - Rise of a New Sun
+Tidings from the East
+The Sword in the Store
+Hope on the Waves
+Elation and Trepidation
+Storm on the Horizon
+His Forgotten Home
+A Guilty Conscience
+Rise of a New Sun
 ## 4.3 - Under the Moonlight
+Gosetsu and Tsuyu
+Gone Like the Morning Dew
+Fruits of Her Labor
+Conscripts and Contingencies
+The Primary Agreement
+Under the Moonlight
+Emissary of the Dawn
 ## 4.4 - Prelude in Violet
+Sisterly Act
+Feel the Burn
+Shadows in the Empire
+A Power in Slumber
+The Will of the Moon
+The Call
+Prelude in Violet
 ## 4.5 - A Requiem for Heroes
+### Часть 1
+Soul Searching
+A Defector's Tidings
+Seiryu's Wall
+Parley on the Front Lines
+The Face of War
+### Часть 2
+A Brief Reprieve
+A Requiem for Heroes
 # 5.0 - Shadowbringers
+The Syrcus Trench
+City of the First
+Travelers of Norvrandt
+In Search of Alphinaud
+In Search of Alisaie
+### Цепочка квестов Альфино / Alphinaud
+A Still Tide
+Open Arms, Closed Gate
+A Fickle Existence
+City of Final Pleasures
+Free to Sightsee
+A Taste of Honey
+A Blessed Instrument
+Emergent Splendor
+### Цепочка квестов Ализэ / Alisaie
+City of the Mord
+Working Off the Meal
+A Desert Crossing
+Following in Her Footprints
+Culling Their Ranks
+A Purchase of Fruit
+The Time Left to Us
+Tears on the Sand
+### Продолжение
+The Lightwardens
+Warrior of Darkness
+An Unwelcome Guest
+The Crystarium's Resolve
+Logistics of War
+The Oracle of Light
+Il Mheg, the Faerie Kingdom
+Sul Uin's Request
+Ys Iala's Errand
+Oul Sigun's Plea
+Unto the Truth
+Courting Cooperation
+The Key to the Castle
+A Visit to the Nu Mou
+A Fitting Payment
+Spore Sweeper
+The Lawless Ones
+The Elder's Answer
+A Resounding Roar
+Memento of a Friend
+Acht-la Ormh Inn
+The Wheel Turns
+A Party Soon Divided
+A Little Faith
+Into the Dark
+A Day in the Neighborhood
+A Helping Hand
+Lost but Not Forgotten
+Saying Good-bye
+Stirring up Trouble
+A Beeautiful Plan
+An Unwanted Proposal
+Put to the Proof
+Into the Wood
+Top of the Tree
+Look to the Stars
+Mi Casa, Toupasa
+Legend of the Not-so-hidden Temple
+The Aftermath
+In Good Faith
+The Burden of Knowledge
+Bearing With It
+Out of the Wood
+When It Rains
+Word from On High
+Small Favors
+The Best Way Out
+Free Trade
+The Trolley Problem
+Rust and Ruin
+On Track
+Down for Maintenance
+The Truth Hurts
+A Convenient Distraction
+A Dirty Job
+Have a Heart
+Full Steam Ahead
+Crossroads
+A Fresh Start
+More than a Hunch
+Return to Eulmore
+A Feast of Lies
+Paradise Fallen
+The Ladder
+The View from Above
+In Mt. Gulg's Shadow
+A Gigantic Undertaking
+Meet the Tholls
+A-Digging We Will Go
+The Duergar's Tewel
+Rich Veins of Hope
+That None Shall Ever Again
+A Breath of Respite
+Extinguishing the Last Light
+Reassuring the Masses
+In His Garden
+The Unbroken Thread
+To Storm-tossed Seas
+Waiting in the Depths
+City of the Ancients
+The Light of Inspiration
+The Illuminated Land
+The End of a World
+A Greater Purpose
+Shadowbringers
 ## 5.1 - Vows of Virtue, Deeds of Cruelty
+Shaken Resolve
+A Grand Adventure
+A Welcome Guest
+Good for the Soul
+Nowhere to Turn
+A Notable Absence
+For the People
+Finding Good Help
+Moving Forward
+Vows of Virtue, Deeds of Cruelty
 ## 5.2 - Echoes of a Fallen Start
+Old Enemies, New Threats
+The Way Home
+Seeking Counsel
+Facing the Truth
+A Sleep Disturbed
+An Old Friend
+Deep Designs
+A Whale's Tale
+Beneath the Surface
+Echoes of a Fallen Star
 ## 5.3 - Reflections in Crystal
+In the Name of the Light
+Heroic Dreams
+Fraying Threads
+Food for the Soul
+Faded Memories
+Etched in the Stars
+The Converging Light
+Hope's Confluence
+Nothing Unsaid
+The Journey Continues
+Unto the Morrow
+Reflections in Crystal
 ## 5.4 - Future Rewritten
+Alisaie's Quest
+The Wisdom of Allag
+Reviving the Legacy
+Forget Us Not
+Like Master, Like Pupil
+The Admiral's Resolve
+The Search for Sicard
+On Rough Seas
+The Great Ship Vylbrand
+Futures Rewritten
 ## 5.5 - Death Unto Dawn
+### Часть 1
+Unto the Breach 		
+Here Be Dragons
+Righteous Indignation 		
+For Vengeance
+The Flames of War
+When the Dust Settles
+### Часть 2
+* The Company We Keep
+* On Official Business
+* Death Unto Dawn
 # 6.0 - Endwalker
+
+    The Next Ship to Sail
+    Old Sharlayan, New to You
+### Цепочка квестов в Шарлаяне / Sharlayan
+    Hitting the Books
+    A Seat at the Last Stand
+    A Labyrinthine Descent
+    Glorified Ratcatcher
+    Deeper into the Maze
+    The Medial Circuit
+    The Full Report, Warts and All
+    A Guide of Sorts
+    Estate Visitor
+### Цепочка квестов в Тавнейре / Thavnair
+    For Thavnair Bound
+    On Low Tide
+    A Fisherman’s Friend
+    House of Divinities
+    The Great Work
+    Shadowed Footsteps
+    A Boy’s Errand
+    Tipping the Scale
+    The Satrap of Radz-at-Han
+### Продолжение
+    In the Dark of the Tower
+    The Jewel of Thavnair
+    The Color of Joy
+
+Main Scenario Quests (LV.82)
+
+    Sound the Bell, School’s In
+    A Capital Idea
+    Best of the Best
+    A Frosty Reception
+    Tracks in the Snow
+    How the Mighty Are Fallen
+    At the End of the Trail
+    A Way Forward
+    The Last Bastion
+    Personae non Gratae
+
+Main Scenario Quests (LV.83)
+
+    His Park Materials
+    No Good Deed
+    Alea lacta Est
+    Strange Bedfellows
+    In from the Cold
+    Gateway of the Gods
+    A Trip to the Moon
+    Sea of Sorrows
+    The Martyr
+
+Main Scenario Quests (LV.84)
+
+    In Shadow’s Wake
+    Helping Hands
+    A Harey Situation
+    A Taste of the Moon
+    Styled a Hero
+    All’s Vale That Endsvale
+    Back to Old Tricks
+    Setting Things Straight
+    Heart of the Matter
+    Returning Home
+
+Main Scenario Quests (LV.85)
+
+    Skies Aflame
+    The Blasphemy Unmasked
+    Amidst the Apocalypse
+    Beyond the Depths of Despair
+    That We Might Live
+    When All Hope Seems Lost
+    Warm Hearts, Rekindled Hopes
+    Simple Pleasures
+    Under His Wing
+    At World’s End
+
+Main Scenario Quests (LV.86)
+
+    Return to the Crystarium
+    Hope Upon a Flower
+    Petalouda Hunt
+    In Search of Hermes
+    Ponder, Warrant, Cherish, Welcome
+    Lives Apart
+    Their Greatest Contribution
+    Aether to Aether
+    A Sentimental Gift
+    Verdict and Execution
+
+Main Scenario Quests (LV.87)
+
+    Travelers at the Crossroads
+    A Past, Not Yet Come to Pass
+    Witness to the Spectacle
+    Worthy of His Back
+    A Flower upon Your Return
+    Hunger in the Garden
+    Words without Sound
+    Follow, Wander, Stumble, Listen
+    Caging the Messenger
+    Thou Must Live, Die, and Know
+
+Main Scenario Quests (LV.88)
+
+    As the Heavens Burn
+    Outside Help
+    Going Underground
+    No Job Too Small
+    Wise Guides
+    Agriculture Shock
+    Sage Council
+    Hither and Yarns
+    Once Forged
+    Bonds of Adamant(ite)
+
+Main Scenario Quests (LV.89)
+
+    Her Children, One and All
+    A Bold Decision
+    Friends Gathered
+    Unto the Heavens
+    A §trαnge New World
+    On Burdεned ωings
+    A Test of Wιll
+    Roads Pαved││Sacri┣ice
+    F//εsh AbanΔon┨Δ
+    Where Kn∞wledge Leads
+Vic┨οry ̈ ̈ ̈╳, │̆││ε Lost
+    ┣┨̈//̈ No┨ΦounΔ•••
+    Hello, World
+    Forge Ahead
+    You’re Not Alone
+    Endwalker
 ## 6.1 - Newfound Adventure
 To be released...
