@@ -419,3 +419,32 @@
   2. Женский
 * [tomestoneconvert](https://host6450.hnt.ru/projects/ffxiv-translation/tomestoneconvert/) - Строки перевода tomestones прошлого дополнения в tomestones of poetics
 * [topicselect](https://host6450.hnt.ru/projects/ffxiv-translation/topicselect/) - Обмен валюты на предметы: Названия обменов
+* [town](https://host6450.hnt.ru/projects/ffxiv-translation/town/) - Локации: Названия городов с рынком
+* [trait](https://host6450.hnt.ru/projects/ffxiv-translation/trait/) - Пассивные навыки: Названия
+* [traittransient](https://host6450.hnt.ru/projects/ffxiv-translation/traittransient/) - Пассивные навыки: Описания
+* [treasure](https://host6450.hnt.ru/projects/ffxiv-translation/treasure/) - Контент на больше 8 человек (Альянсовые рейды, Бозья / Bozja): Названия сундуков с сокровищами
+* [tribe](https://host6450.hnt.ru/projects/ffxiv-translation/tribe/) - Раса: Названия кланов
+  1. Мужской пол
+  2. Женский пол
+* [tripletriadcard](https://host6450.hnt.ru/projects/ffxiv-translation/tripletriadcard/) - Тройное Трио / Triple Triad: Карты
+  1. Ед. число (используется как название)
+  2. Мн. число (в английском и японском тут 0)
+  3. Описание
+* [tripletriadcardtype](https://host6450.hnt.ru/projects/ffxiv-translation/tripletriadcardtype/) - Тройное Трио / Triple Triad: Названия типов карт
+* [tripletriadcompetition](https://host6450.hnt.ru/projects/ffxiv-translation/tripletriadcompetition/) - Тройное Трио / Triple Triad: Названия турниров
+* [tripletriadrule](https://host6450.hnt.ru/projects/ffxiv-translation/tripletriadrule/) - Тройное Трио / Triple Triad: Правила
+  1. Название
+  2. Описание
+* [warp](https://host6450.hnt.ru/projects/ffxiv-translation/warp/) - Переход в другую локацию
+  1. Строка пункта в диалоговом окне, если есть
+  2. Строка вопроса о переходе
+* [warplogic](https://host6450.hnt.ru/projects/ffxiv-translation/warplogic/) - Переход в другую локацию: Тут из всех столбцов интересны только варианты ответа "Да" и "Нет"
+* [weather](https://host6450.hnt.ru/projects/ffxiv-translation/weather/) - Погода
+  1. Название
+  2. Прилагательное
+  iii-vi. Не используется
+* [weddingbgm](https://host6450.hnt.ru/projects/ffxiv-translation/weddingbgm/) - Церемония Вечных Уз / Ceremony of Eternal Bonding: Названия возможной фоновой музыки
+* [weeklybingotext](https://host6450.hnt.ru/projects/ffxiv-translation/weeklybingotext/) - Журнал Хлои / Wonderous Tails: Названия возможных миссий для выполнения
+* [xpvpgroupactivity](https://host6450.hnt.ru/projects/ffxiv-translation/xpvpgroupactivity/) - PvP: Уведомления о команде
+* [yardcatalogcategory](https://host6450.hnt.ru/projects/ffxiv-translation/yardcatalogcategory/) - Жилая площадь / Housing: Названия категорий в каталоге уличной мебели
+* [ykw](https://host6450.hnt.ru/projects/ffxiv-translation/ykw/) - Yo-kai Watch: Фразы миньонов
