@@ -1,928 +1,951 @@
+
 Здесь будут приведены ссылки на файлы квестов основного сюжета (MSQ)
 
 **Внимание! Эта страница содержит названия всех квестов главного сюжета. Некоторые из них содержат в себе спойлеры.**
+
 ### Правила перевода
 * Названия квестов:
   * Помним, что в русском языке не принято писать в названиях каждое слово с большой буквы (за исключениями, которые в рамках перевода наверняка не будут применимы)
+  * В глаголах повелительного наклонения обращаемся на «ты»: _«Don't Look Down»_ - _«Не смотри вниз»_
+  * Имеем в виду, что названия квестов могут быть отсылками. Например, _«You Shall Not Trespass»_ - _«You shall not pass!»_ из «Властелина колец». В таких случаях по возможности стараемся сохранять отсылку: находим материал в официальном переводе/дубляже, берём фразу оттуда и с помощью фантазии чуть-чуть её меняем
+  * Вполне допустимо и даже приветствуется вставка авторских отсылок на поп-культуру
 * Записи журнала:
   * Описываем происходящее в настоящем времени
   * Говорим об игроке на «вы»: _«Вы соглашаетесь и отправляетесь спасать жизнь очередному случайному человеку»_
 * Цели квеста:
   * Обращаемся к игроку на «вы»: _«Поговорите с (кем-то)»_
-  * Не игнорируем подсветку глоссария и используем текущие переводы терминов и различных названий
+  * Не игнорируем подсветку глоссариев и используем текущие переводы названий локаций, персонажей и т.д.
   * Если какое-либо имя собственное (имя NPC, название локации, предмета и т.д.) не переведено, то лучше оставить его пока непереведённым
   * Для целей квестов, где нужно применить эмоцию, помещайте команду в скобки: _«Отдайте имперскому центуриону честь по-имперски (/imperialsalute)»_
 * Диалоги квеста:
-  * Настоятельно рекомендуется смотреть параллельно на кат-сцену, чтобы точнее передать эмоции говорящих персонажей и вообще иметь контекст происходящего 
+  * Настоятельно рекомендуется смотреть параллельно на кат-сцену, чтобы точнее передать эмоции говорящих персонажей и вообще иметь контекст происходящего
+  * В ARR есть квесты, которые были переделаны с целью укорочения сюжетной линии. У таких квестов есть два файла: старый и новый. Старый стал содержать в себе строки в духе _«Этот квест был переделан, откажитесь и возьмите его ещё раз»_. Новый является непосредственно переделанным квестом.
 
 # 2.0 - A Realm Reborn
 ### Гридания / Gridania
-* Close to Home
-* To the Bannock
-* Passing Muster
-* Chasing Shadows
-* Eggs over Queasy
-* Surveying the Damage
-* A Soldier's Breakfast
-* Spirithold Broken
-* On to Bentbranch
-* You Shall Not Trespass
-* Don't Look Down
-* In the Grim Darkness of the Forest
-* Threat Level Elevated
-* Migrant Marauders
-* A Hearer Is Often Late
-* Salvaging the Scene
-* Leia's Legacy
-* Dread Is in the Air
-* To Guard a Guardian
-* Festive Endeavors
-* Renewing the Covenant
-* The Gridanian Envoy
-* Call of the Sea
+* Пролог
+	* Новый авантюрист (Кат-сцена)
+	* Авантюрист, переживший 1.0 (Кат-сцена)
+* Close to Home ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=b18c4ba96f14ad9c&sort_by=timestamp)):
+	* Копейщик ([Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-000-manfst002_00085/))
+	* Лучник ([Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-manfst003_00123/))
+	* Элементалист ([Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-manfst004_00124/))
+* To the Bannock ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=d77691d2ea2f1413&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-000-subfst005_00028/))
+* Passing Muster ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=dc26ffe05358cbf4&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-002-subfst045_00201/))
+* Chasing Shadows ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=3161a07eb32c9d0c&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-004-manfst005_00445/))
+* Eggs over Queasy ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=6f56b90b93ad7886&sort_by=timestamp) / [Старый квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-subfst034_00128/) / [Новый квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-038-xxafst034_03854/))
+* Surveying the Damage ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=a40d87c207e03ebb&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-subfst038_00175/))
+* A Soldier's Breakfast ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=4d6f1cb269d53de5&sort_by=timestamp) / [Старый квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-subfst038_00175/) / [Новый квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-038-xxafst031_03855/))
+* Spirithold Broken ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=a2e0bf9b2ea49a02&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-subfst035_00129/))
+* On to Bentbranch ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=eef5ca2f9b980e87&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-subfst027_00176/))
+* You Shall Not Trespass ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=bdb64741908d25cf&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-003-subfst049_00376/))
+* Don't Look Down ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=cfccfe7f1f1d0a4a&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-003-subfst056_00377/))
+* In the Grim Darkness of the Forest ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=e3eb28d41f1495d4&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-003-subfst058_00379/))
+* Threat Level Elevated ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=8d0244061cc982be&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-003-subfst059_00380/))
+* Migrant Marauders ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=80b008c45efe511f&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-003-subfst060_00381/))
+* A Hearer Is Often Late ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=ab67a652bbaace14&sort_by=timestamp) / [Старый квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-003-subfst068_00384/) / Новый квест)
+* Salvaging the Scene ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7953625ca6ed8690&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-003-subfst073_00387/))
+* Leia's Legacy ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=a21dcf5a91352912&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-subfst055_00161/))
+* Dread Is in the Air ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=ea0da002adf6eaaf&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-004-manfst006_00446/))
+* To Guard a Guardian ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=9c501be2d0887095&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-004-manfst007_00447/))
+* Festive Endeavors ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7a679da9a6fbca56&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-004-manfst008_00448/))
+* Renewing the Covenant ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=494b95e4a1406ed5&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-004-manfst009_00449/))
+* The Gridanian Envoy ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=675e64212edf720f&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manfst200_00507/))
+* Call of the Sea ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7966a8c539c8a33b&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-subfst102_00673/))
 ### Лимса Ломинса / Limsa Lominsa
-* Close to Home
-* On to Summerford
-* Dressed to Call
-* Lurkers in the Grotto
-* Washed Up
-* Double Dealing
-* Loam Maintenance
-* Plowshares to Swords
-* Just Deserts
-* Sky-high
-* Thanks a Million
-* Relighting the Torch
-* On to the Drydocks
-* Without a Doubt
-* Righting the Shipwright
-* Do Angry Pirates Dream
-* Victory in Peril
-* Men of the Blue Tattoos
-* Feint and Strike
-* High Society
-* A Mizzenmast Repast
-* The Lominsan Envoy
-* Call of the Sea
+* Пролог
+	* Новый авантюрист (Кат-сцена)
+	* Авантюрист, переживший 1.0 (Кат-сцена)
+* Close to Home ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=b18c4ba96f14ad9c&sort_by=timestamp)):
+	* Мародёр ([Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-mansea002_00108/))
+	* Арканист ([Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-mansea003_00109/))
+* On to Summerford ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7d7db14cc326d98&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-004-subsea050_00462/))
+* Dressed to Call ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=a258c6167afeac31&sort_by=timestamp) / Квест)
+* Lurkers in the Grotto ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=11341a1cfb0da0d9&sort_by=timestamp) / Квест)
+* Washed Up ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=3398fd429818da4e&sort_by=timestamp) / Квест)
+* Double Dealing ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=2e2a73c4487f53aa&sort_by=timestamp) / Квест)
+* Loam Maintenance ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=2cd660e8c01993cb&sort_by=timestamp) / Квест)
+* Plowshares to Swords ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=11c80a3ce6ff3527&sort_by=timestamp) / Квест)
+* Just Deserts ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=3a075af2ff350523&sort_by=timestamp) / Квест)
+* Sky-high ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=d93374cb07642858&sort_by=timestamp) / Квест)
+* Thanks a Million ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=9bac59693f7760c3&sort_by=timestamp) / Квест)
+* Relighting the Torch ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=62a6538d84996a56&sort_by=timestamp) / Квест)
+* On to the Drydocks ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=f8ed7382e7f228d9&sort_by=timestamp) / Квест)
+* Without a Doubt ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=a39e4dd047be6b35&sort_by=timestamp) / Квест)
+* Righting the Shipwright ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=e2181236577d9fbe&sort_by=timestamp) / Квест)
+* Do Angry Pirates Dream ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=a9ecb0b08873d5ae&sort_by=timestamp) / Квест)
+* Victory in Peril ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=88fad8a3e04eb028&sort_by=timestamp) / Квест)
+* Men of the Blue Tattoos ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=1224d6ee2cffdc14&sort_by=timestamp) / Квест)
+* Feint and Strike ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=e402232d983aab1b&sort_by=timestamp) / Квест)
+* High Society ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=5d300a3160497f7f&sort_by=timestamp) / Квест)
+* A Mizzenmast Repast ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=94ba2002331f0c87&sort_by=timestamp) / Квест)
+* The Lominsan Envoy ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=361b0fafcf6141d7&sort_by=timestamp) / Квест)
+* Call of the Sea ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7966a8c539c8a33b&sort_by=timestamp) / Квест)
 ### Уль'да / Ul'dah
-* Close to Home
-* We Must Rebuild
-* Nothing to See Here
-* Underneath the Sultantree
-* Step Nine
-* Prudence at This Junction
-* Out of House and Home
-* Way Down in the Hole
-* Takin' What They're Givin'
-* Supply and Demands
-* Give It to Me Raw
-* The Perfect Swarm
-* Last Letter to Lost Hope
-* Heir Today, Gone Tomorrow
-* Passing the Blade
-* Following Footfalls
-* Storms on the Horizon
-* Oh Captain, My Captain
-* Secrets and Lies
-* Duty, Honor, Country
-* A Matter of Tradition
-* A Royal Reception
-* The Ul'dahn Envoy
-* Call of the Sea
+* Пролог
+	* Новый авантюрист (Кат-сцена)
+	* Авантюрист, переживший 1.0 (Кат-сцена)
+* Close to Home ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=b18c4ba96f14ad9c&sort_by=timestamp)):
+	* Гладиатор ([Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil002_00568/))
+	* Борец ([Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil003_00569/))
+	* Оккультист ([Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil004_00570/))
+* We Must Rebuild ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=ef45376ae2dfc11b&sort_by=timestamp) / Квест)
+* Nothing to See Here ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=d1bcc29dff9536e5&sort_by=timestamp) / Квест)
+* Underneath the Sultantree ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=9836120e27926507&sort_by=timestamp) / Квест)
+* Step Nine ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=63c628090f654bf7&sort_by=timestamp) / Квест)
+* Prudence at This Junction ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=2e5d45887bc42b9d&sort_by=timestamp) / Квест)
+* Out of House and Home ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=ca42f4397920fe93&sort_by=timestamp) / Квест)
+* Way Down in the Hole ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=4d7e622062f8f38b&sort_by=timestamp) / Квест)
+* Takin' What They're Givin' ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=4ed1ebd8b3ce95d8&sort_by=timestamp) / Квест)
+* Supply and Demands ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=a8e471dd085651df&sort_by=timestamp) / Квест)
+* Give It to Me Raw ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=eae0a59868a21704&sort_by=timestamp) / Квест)
+* The Perfect Swarm ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=99175a3ec4f9cdbe&sort_by=timestamp) / Квест)
+* Last Letter to Lost Hope ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=adf8faf50c204651&sort_by=timestamp) / Квест)
+* Heir Today, Gone Tomorrow ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=f4ffb68d103d70ac&sort_by=timestamp) / Квест)
+* Passing the Blade ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=b04161852f76ade0&sort_by=timestamp) / Квест)
+* Following Footfalls ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=166911fbf458b081&sort_by=timestamp) / Квест)
+* Storms on the Horizon ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=58c26b1b1d057be9&sort_by=timestamp) / Квест)
+* Oh Captain, My Captain ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=dc570dd1b51ebbf5&sort_by=timestamp) / Квест)
+* Secrets and Lies ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=ddbbc89b99c41f7e&sort_by=timestamp) / Квест)
+* Duty, Honor, Country ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=4620aff750147963&sort_by=timestamp) / Квест)
+* A Matter of Tradition ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=1d8b82c9a8f07c59&sort_by=timestamp) / Квест)
+* A Royal Reception ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=2daa4bbe80fdf944&sort_by=timestamp) / Квест)
+* The Ul'dahn Envoy ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=aa6af837f243bd4d&sort_by=timestamp) / Квест)
+* Call of the Sea ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7966a8c539c8a33b&sort_by=timestamp) / Квест)
 ### Общие
-* It's Probably Pirates
-* Call of the Forest
-* Fire in the Gloom
-* Call of the Desert
-* Into a Copper Hell
-* The Scions of the Seventh Dawn
-* A Wild Rose by Any Other Name
-* Unsolved Mystery
-* What Poor People Think
-* A Proper Burial
-* For the Children
-* Amalj'aa Wrong Places
-* Dressed to Deceive
-* Life, Materia and Everything
-* Lord of the Inferno
-* A Hero in the Making
+* It's Probably Pirates (Название / Квест)
+* Call of the Forest (Название / Квест)
+* Fire in the Gloom (Название / Квест)
+* Call of the Desert (Название / Квест)
+* Into a Copper Hell (Название / Квест)
+* The Scions of the Seventh Dawn (Название / Квест)
+* A Wild Rose by Any Other Name (Название / Квест)
+* Unsolved Mystery (Название / Квест)
+* What Poor People Think (Название / Квест)
+* A Proper Burial (Название / Квест)
+* For the Children (Название / Квест)
+* Amalj'aa Wrong Places (Название / Квест)
+* Dressed to Deceive (Название / Квест)
+* Life, Materia and Everything (Название / Квест)
+* Lord of the Inferno (Название / Квест)
+* A Hero in the Making (Название / Квест)
 ### Выбор Великой Компании / Grand Company - Twin Adder
-* The Company You Keep
-* Wood's Will Be Done
+* The Company You Keep (Название / Квест)
+* Wood's Will Be Done (Название / Квест)
 ### Выбор Великой Компании / Grand Company - Maelstrom
-* The Company You Keep
-* Till Sea Swallows All
+* The Company You Keep (Название / Квест)
+* Till Sea Swallows All (Название / Квест)
 ### Выбор Великой Компании / Grand Company - Immortal Flames
-* The Company You Keep
-* For Coin and Country
+* The Company You Keep (Название / Квест)
+* For Coin and Country (Название / Квест)
 ### Общие
-* Sylph-management
-* We Come in Peace
-* Sylphic Studies
-* First Impressions
-* First Contact
-* Dance Dance Diplomacy
-* Forest Friend
-* Presence of the Enemy
-* Brotherly Love
-* Spirited Away
-* Druthers House Rules
-* Never Forget
-* Microbrewing
-* Like Fine Wine
-* Sylphish Concerns
-* Nouveau Riche
-* Into the Beast's Maw
-* A Simple Gift
-* Believe in Your Sylph
-* Back from the Wood
-* Shadow of Darkness
-* Highbridge Times
-* Where There Is Smoke
-* On to Little Ala Mhigo
-* Tea for Three
-* Foot in the Door
-* Meeting with the Resistance
-* Killing Him Softly
-* Helping Horn
-* He Ain't Heavy
-* Come Highly Recommended
-* The Bear and the Young'uns' Cares
-* Wilred Wants You
-* Big Trouble in Little Ala Mhigo
-* Back to Square One
-* Terror at Fallgourd
-* Ziz Is So Ridiculous
-* Rock of Rancor
-* Seeing Eye to Winged Eye
-* Power of Deduction
-* Secret of the White Lily
-* Skeletons in Her Closet
-* Wrath of the Titan
-* Tales from the Tidus Slayer
-* Hungry Hungry Goobbues
-* The Lominsan Way
-* Nix That
-* A Modest Proposal
-* Trial by Turtle
-* The Perfect Prey
-* When the Worm Turns
-* There and Back Again
-* The Things We Do for Cheese
-* What Do You Mean You Forgot the Wine
-* An Offer You Can Refuse
-* It Won't Work
-* Give a Man a Drink
-* That Weight
-* Battle Scars
-* It Was a Very Good Year
-* In the Company of Heroes
-* As You Wish
-* Lord of Crags
-* All Good Things
-* You Can't Take It with You
-* Bringing out the Dead
-* Bury Me Not on the Lone Prairie
-* Eyes on Me
-* He Who Waited Behind
-* Cold Reception
-* The Unending War
-* Men of Honor
-* Three for Three
-* The Rose and the Unicorn
-* The Talk of Coerthas
-* Road to Redemption
-* Following the Evidence
-* In the Eyes of Gods and Men
-* The Final Flight of the Enterprise
-* Ye of Little Faith
-* Factual Folklore
-* The Best Inventions
-* Influencing Inquisitors
-* By the Lights of Ishgard
-* Blood for Blood
-* The Heretic among Us
-* In Pursuit of the Past
-* Into the Eye of the Storm
-* Sealed with Science
-* With the Utmost Care
-* A Promising Prospect
-* It's Probably Not Pirates
-* Representing the Representative
-* The Reluctant Researcher
-* Sweet Somethings
-* History Repeating
-* The Curious Case of Giggity
-* Better Late than Never
-* Lady of the Vortex
-* Reclamation
-* Casing the Castrum
-* Eyes on the Empire
-* Footprints in the Snow
-* Monumental Hopes
-* Notorious Biggs
-* Come-Into-My-Castrum
-* Getting Even with Garlemald
-* Drowning Out the Voices
-* Acting the Part
-* Dressed for Conquest
-* Fool Me Twice
-* Every Little Thing She Does Is Magitek
-* Escape from Castrum Centri
-* The Black Wolf's Ultimatum
-* Operation Archon
-* A Hero in Need
-* Hearts on Fire
-* Rock the Castrum
-* The Ultimate Weapon
+* Sylph-management (Название / Квест)
+* We Come in Peace (Название / Квест)
+* Sylphic Studies (Название / Квест)
+* First Impressions (Название / Квест)
+* First Contact (Название / Квест)
+* Dance Dance Diplomacy (Название / Квест)
+* Forest Friend (Название / Квест)
+* Presence of the Enemy (Название / Квест)
+* Brotherly Love (Название / Квест)
+* Spirited Away (Название / Квест)
+* Druthers House Rules (Название / Квест)
+* Never Forget (Название / Квест)
+* Microbrewing (Название / Квест)
+* Like Fine Wine (Название / Квест)
+* Sylphish Concerns (Название / Квест)
+* Nouveau Riche (Название / Квест)
+* Into the Beast's Maw (Название / Квест)
+* A Simple Gift (Название / Квест)
+* Believe in Your Sylph (Название / Квест)
+* Back from the Wood (Название / Квест)
+* Shadow of Darkness (Название / Квест)
+* Highbridge Times (Название / Квест)
+* Where There Is Smoke (Название / Квест)
+* On to Little Ala Mhigo (Название / Квест)
+* Tea for Three (Название / Квест)
+* Foot in the Door (Название / Квест)
+* Meeting with the Resistance (Название / Квест)
+* Killing Him Softly (Название / Квест)
+* Helping Horn (Название / Квест)
+* He Ain't Heavy (Название / Квест)
+* Come Highly Recommended (Название / Квест)
+* The Bear and the Young'uns' Cares (Название / Квест)
+* Wilred Wants You (Название / Квест)
+* Big Trouble in Little Ala Mhigo (Название / Квест)
+* Back to Square One (Название / Квест)
+* Terror at Fallgourd (Название / Квест)
+* Ziz Is So Ridiculous (Название / Квест)
+* Rock of Rancor (Название / Квест)
+* Seeing Eye to Winged Eye (Название / Квест)
+* Power of Deduction (Название / Квест)
+* Secret of the White Lily (Название / Квест)
+* Skeletons in Her Closet (Название / Квест)
+* Wrath of the Titan (Название / Квест)
+* Tales from the Tidus Slayer (Название / Квест)
+* Hungry Hungry Goobbues (Название / Квест)
+* The Lominsan Way (Название / Квест)
+* Nix That (Название / Квест)
+* A Modest Proposal (Название / Квест)
+* Trial by Turtle (Название / Квест)
+* The Perfect Prey (Название / Квест)
+* When the Worm Turns (Название / Квест)
+* There and Back Again (Название / Квест)
+* The Things We Do for Cheese (Название / Квест)
+* What Do You Mean You Forgot the Wine (Название / Квест)
+* An Offer You Can Refuse (Название / Квест)
+* It Won't Work (Название / Квест)
+* Give a Man a Drink (Название / Квест)
+* That Weight (Название / Квест)
+* Battle Scars (Название / Квест)
+* It Was a Very Good Year (Название / Квест)
+* In the Company of Heroes (Название / Квест)
+* As You Wish (Название / Квест)
+* Lord of Crags (Название / Квест)
+* All Good Things (Название / Квест)
+* You Can't Take It with You (Название / Квест)
+* Bringing out the Dead (Название / Квест)
+* Bury Me Not on the Lone Prairie (Название / Квест)
+* Eyes on Me (Название / Квест)
+* He Who Waited Behind (Название / Квест)
+* Cold Reception (Название / Квест)
+* The Unending War (Название / Квест)
+* Men of Honor (Название / Квест)
+* Three for Three (Название / Квест)
+* The Rose and the Unicorn (Название / Квест)
+* The Talk of Coerthas (Название / Квест)
+* Road to Redemption (Название / Квест)
+* Following the Evidence (Название / Квест)
+* In the Eyes of Gods and Men (Название / Квест)
+* The Final Flight of the Enterprise (Название / Квест)
+* Ye of Little Faith (Название / Квест)
+* Factual Folklore (Название / Квест)
+* The Best Inventions (Название / Квест)
+* Influencing Inquisitors (Название / Квест)
+* By the Lights of Ishgard (Название / Квест)
+* Blood for Blood (Название / Квест)
+* The Heretic among Us (Название / Квест)
+* In Pursuit of the Past (Название / Квест)
+* Into the Eye of the Storm (Название / Квест)
+* Sealed with Science (Название / Квест)
+* With the Utmost Care (Название / Квест)
+* A Promising Prospect (Название / Квест)
+* It's Probably Not Pirates (Название / Квест)
+* Representing the Representative (Название / Квест)
+* The Reluctant Researcher (Название / Квест)
+* Sweet Somethings (Название / Квест)
+* History Repeating (Название / Квест)
+* The Curious Case of Giggity (Название / Квест)
+* Better Late than Never (Название / Квест)
+* Lady of the Vortex (Название / Квест)
+* Reclamation (Название / Квест)
+* Casing the Castrum (Название / Квест)
+* Eyes on the Empire (Название / Квест)
+* Footprints in the Snow (Название / Квест)
+* Monumental Hopes (Название / Квест)
+* Notorious Biggs (Название / Квест)
+* Come-Into-My-Castrum (Название / Квест)
+* Getting Even with Garlemald (Название / Квест)
+* Drowning Out the Voices (Название / Квест)
+* Acting the Part (Название / Квест)
+* Dressed for Conquest (Название / Квест)
+* Fool Me Twice (Название / Квест)
+* Every Little Thing She Does Is Magitek (Название / Квест)
+* Escape from Castrum Centri (Название / Квест)
+* The Black Wolf's Ultimatum (Название / Квест)
+* Operation Archon (Название / Квест)
+* A Hero in Need (Название / Квест)
+* Hearts on Fire (Название / Квест)
+* Rock the Castrum (Название / Квест)
+* The Ultimate Weapon (Название / Квест)
 ## 2.1 - A Realm Awoken
-* The Price of Principles
-* Moving On
-* All Things in Time
-* Laying the Foundation
-* It's Possibly a Primal
-* Hail to the King, Kupo
-* You Have Selected Regicide
-* On the Properties of Primals
-* The Gifted
-* Build on the Stone
+* The Price of Principles (Название / Квест)
+* Moving On (Название / Квест)
+* All Things in Time (Название / Квест)
+* Laying the Foundation (Название / Квест)
+* It's Possibly a Primal (Название / Квест)
+* Hail to the King, Kupo (Название / Квест)
+* You Have Selected Regicide (Название / Квест)
+* On the Properties of Primals (Название / Квест)
+* The Gifted (Название / Квест)
+* Build on the Stone (Название / Квест)
 ## 2.2 - Through the Maelstrom
-* Still Waters
-* A Final Temptation
-* The Mother of Exiles
-* Promises to Keep
-* Yugiri's Game
-* Why We Adventure
-* All Due Respect
-* The Sea Rises
-* Scouts in Distress
-* The Gift of Eternity
-* Into the Heart of the Whorl
-* Lord of the Whorl
-* When Yugiri Met the Fraternity
-* Through the Maelstrom
+* Still Waters (Название / Квест)
+* A Final Temptation (Название / Квест)
+* The Mother of Exiles (Название / Квест)
+* Promises to Keep (Название / Квест)
+* Yugiri's Game (Название / Квест)
+* Why We Adventure (Название / Квест)
+* All Due Respect (Название / Квест)
+* The Sea Rises (Название / Квест)
+* Scouts in Distress (Название / Квест)
+* The Gift of Eternity (Название / Квест)
+* Into the Heart of the Whorl (Название / Квест)
+* Lord of the Whorl (Название / Квест)
+* When Yugiri Met the Fraternity (Название / Квест)
+* Through the Maelstrom (Название / Квест)
 ## 2.3 - Defenders of Eorzea
-* The Great Divide
-* Desperate Times
-* Shock and Awe
-* Reap the Whirlwind
-* Revolution
-* Stories We Tell
-* Lord of Levin
-* Levin an Impression
-* What Little Gods Are Made Of
-* Guardian of Eorzea
-* Recruiting the Realm
-* Heretical Harassment
-* When the Cold Sets In
-* Brave New Companions
+* The Great Divide (Название / Квест)
+* Desperate Times (Название / Квест)
+* Shock and Awe (Название / Квест)
+* Reap the Whirlwind (Название / Квест)
+* Revolution (Название / Квест)
+* Stories We Tell (Название / Квест)
+* Lord of Levin (Название / Квест)
+* Levin an Impression (Название / Квест)
+* What Little Gods Are Made Of (Название / Квест)
+* Guardian of Eorzea (Название / Квест)
+* Recruiting the Realm (Название / Квест)
+* Heretical Harassment (Название / Квест)
+* When the Cold Sets In (Название / Квест)
+* Brave New Companions (Название / Квест)
 ## 2.4 - Dreams of Ice
-* Traitor in the Midst
-* Back and Fourth
-* Coming to Terms
-* The Intercession of Saints
-* Strength in Unity
-* Dark Words, Dark Deeds
-* First Blood
-* The Path of the Righteous
-* For the Greater Good
-* Tendrils of Intrigue
-* Chasing Ivy
-* In Flagrante Delicto
-* A Simple Plan
-* The Instruments of Our Deliverance
-* The Road Less Traveled
-* Eyes Unclouded
-* The Reason Roaille
-* Let Us Cling Together
+* Traitor in the Midst (Название / Квест)
+* Back and Fourth (Название / Квест)
+* Coming to Terms (Название / Квест)
+* The Intercession of Saints (Название / Квест)
+* Strength in Unity (Название / Квест)
+* Dark Words, Dark Deeds (Название / Квест)
+* First Blood (Название / Квест)
+* The Path of the Righteous (Название / Квест)
+* For the Greater Good (Название / Квест)
+* Tendrils of Intrigue (Название / Квест)
+* Chasing Ivy (Название / Квест)
+* In Flagrante Delicto (Название / Квест)
+* A Simple Plan (Название / Квест)
+* The Instruments of Our Deliverance (Название / Квест)
+* The Road Less Traveled (Название / Квест)
+* Eyes Unclouded (Название / Квест)
+* The Reason Roaille (Название / Квест)
+* Let Us Cling Together (Название / Квест)
 ## 2.5 - Before the Fall
 ### Часть 1
-* Good Intentions
-* Bait and Switch
-* Best Laid Schemes
-* The Rising Chorus
-* Aether on Demand
-* On the Counteroffensive
-* An Uninvited Ascian
-* In Memory of Moenbryda
+* Good Intentions (Название / Квест)
+* Bait and Switch (Название / Квест)
+* Best Laid Schemes (Название / Квест)
+* The Rising Chorus (Название / Квест)
+* Aether on Demand (Название / Квест)
+* On the Counteroffensive (Название / Квест)
+* An Uninvited Ascian (Название / Квест)
+* In Memory of Moenbryda (Название / Квест)
 ### Часть 2
-* Mask of Grief
-* Defenders for Ishgard
-* The Wyrm's Roar
-* Committed to the Cause
-* Volunteer Dragonslayers
-* An Allied Perspective
-* The Steps of Faith
-* Administrative Decision
-* An Unexpected Ambition
-* Ancient Ways, Timeless Wants
-* Where We Are Needed
-* The Least among Us
-* A Time to Every Purpose
-* Come, but Not Gone
-* The Parting Glass
-* Before the Dawn
+* Mask of Grief (Название / Квест)
+* Defenders for Ishgard (Название / Квест)
+* The Wyrm's Roar (Название / Квест)
+* Committed to the Cause (Название / Квест)
+* Volunteer Dragonslayers (Название / Квест)
+* An Allied Perspective (Название / Квест)
+* The Steps of Faith (Название / Квест)
+* Administrative Decision (Название / Квест)
+* An Unexpected Ambition (Название / Квест)
+* Ancient Ways, Timeless Wants (Название / Квест)
+* Where We Are Needed (Название / Квест)
+* The Least among Us (Название / Квест)
+* A Time to Every Purpose (Название / Квест)
+* Come, but Not Gone (Название / Квест)
+* The Parting Glass (Название / Квест)
+* Before the Dawn (Название / Квест)
 # 3.0 - Heavensward
-* Coming to Ishgard
-* Taking in the Sights
-* The Better Half
+* Coming to Ishgard (Название / Квест)
+* Taking in the Sights (Название / Квест)
+* The Better Half (Название / Квест)
 ### Цепочка квестов от Artoirel
-* Over the Wall
-* Work in Progress
-* The First and Foremost
-* From on High
-* Reconnaissance Lost
-* At the End of Our Hope
-* Knights Be Not Proud
+* Over the Wall (Название / Квест)
+* Work in Progress (Название / Квест)
+* The First and Foremost (Название / Квест)
+* From on High (Название / Квест)
+* Reconnaissance Lost (Название / Квест)
+* At the End of Our Hope (Название / Квест)
+* Knights Be Not Proud (Название / Квест)
 ### Цепочка квестов от Emmanellain
-* Onwards and Upwards
-* An Indispensable Ally
-* Meeting the Neighbors
-* Sense of Urgency
-* Hope Springs Eternal
-* A Series of Unfortunate Events
-* A Reward Long in Coming
+* Onwards and Upwards (Название / Квест)
+* An Indispensable Ally (Название / Квест)
+* Meeting the Neighbors (Название / Квест)
+* Sense of Urgency (Название / Квест)
+* Hope Springs Eternal (Название / Квест)
+* A Series of Unfortunate Events (Название / Квест)
+* A Reward Long in Coming (Название / Квест)
 ### Продолжение
-* Divine Intervention
-* Disclosure
-* Flame General Affairs
-* In Search of Raubahn
-* Keeping the Flame Alive
-* To Siege or Not to Siege
-* Alphinaud's Way
-* In Search of Iceheart
-* From One Heretic to Another
-* Sounding Out the Amphitheatre
-* Camp of the Convictors
-* Purple Flame, Purple Flame
-* Where the Chocobos Roam
-* Worse than Dragons
-* The Trine Towers
-* Gifts for the Outcasts
-* The Nonmind
-* A Gnathic Deity
-* Breaking into Hives
-* Lord of the Hive
-* Mourn in Passing
-* Beyond the Clouds
-* Mountaintop Diplomacy
-* Moghan's Trial
-* Mogmug's Trial
-* Mogwin's Trial
-* Moglin's Judgment
-* Leaving Moghome
-* The Road to Zenith
-* Waiting for the Wind to Change
-* Heart of Ice
-* The Wyrm's Lair
-* New Winds, Old Friends
-* A General Summons
-* Awakening in Ul'dah
-* A Brave Resolution
-* Ready to Fly
-* Into the Aery
-* The Song Begins
-* Unrest in Ishgard
-* He Who Would Not Be Denied
-* Ill-weather Friends
-* The Spice of Life
-* Noble Indiscretions
-* A Child Apart
-* Bloodlines
-* Fire and Blood
-* A Knight's Calling
-* The Sins of Antiquity
-* In Search of the Soleil
-* Into the Blue
-* Familiar Faces
-* Devourer of Worlds
-* Black and the White
-* Bolt, Chain, and Island
-* A Difference of Opinion
-* One Good Turn
-* An Engineering Enterprise
-* Aetherial Trail
-* Lost in the Lifestream
-* Tataru's Surprise
-* Onward to Sharlayan
-* A Great New Nation
-* Golems Begone
-* An Illuminati Incident
-* Leaving Idyllshire
-* Matoya's Cave
-* Forbidden Knowledge
-* An Eye for Aether
-* Hour of Departure
-* The First Flight of the Excelsior
-* Systematic Exploration
-* In Node We Trust
-* Chimerical Maintenance
-* Close Encounters of the VIth Kind
-* Fetters of Lament
-* Heavensward
+* Divine Intervention (Название / Квест)
+* Disclosure (Название / Квест)
+* Flame General Affairs (Название / Квест)
+* In Search of Raubahn (Название / Квест)
+* Keeping the Flame Alive (Название / Квест)
+* To Siege or Not to Siege (Название / Квест)
+* Alphinaud's Way (Название / Квест)
+* In Search of Iceheart (Название / Квест)
+* From One Heretic to Another (Название / Квест)
+* Sounding Out the Amphitheatre (Название / Квест)
+* Camp of the Convictors (Название / Квест)
+* Purple Flame, Purple Flame (Название / Квест)
+* Where the Chocobos Roam (Название / Квест)
+* Worse than Dragons (Название / Квест)
+* The Trine Towers (Название / Квест)
+* Gifts for the Outcasts (Название / Квест)
+* The Nonmind (Название / Квест)
+* A Gnathic Deity (Название / Квест)
+* Breaking into Hives (Название / Квест)
+* Lord of the Hive (Название / Квест)
+* Mourn in Passing (Название / Квест)
+* Beyond the Clouds (Название / Квест)
+* Mountaintop Diplomacy (Название / Квест)
+* Moghan's Trial (Название / Квест)
+* Mogmug's Trial (Название / Квест)
+* Mogwin's Trial (Название / Квест)
+* Moglin's Judgment (Название / Квест)
+* Leaving Moghome (Название / Квест)
+* The Road to Zenith (Название / Квест)
+* Waiting for the Wind to Change (Название / Квест)
+* Heart of Ice (Название / Квест)
+* The Wyrm's Lair (Название / Квест)
+* New Winds, Old Friends (Название / Квест)
+* A General Summons (Название / Квест)
+* Awakening in Ul'dah (Название / Квест)
+* A Brave Resolution (Название / Квест)
+* Ready to Fly (Название / Квест)
+* Into the Aery (Название / Квест)
+* The Song Begins (Название / Квест)
+* Unrest in Ishgard (Название / Квест)
+* He Who Would Not Be Denied (Название / Квест)
+* Ill-weather Friends (Название / Квест)
+* The Spice of Life (Название / Квест)
+* Noble Indiscretions (Название / Квест)
+* A Child Apart (Название / Квест)
+* Bloodlines (Название / Квест)
+* Fire and Blood (Название / Квест)
+* A Knight's Calling (Название / Квест)
+* The Sins of Antiquity (Название / Квест)
+* In Search of the Soleil (Название / Квест)
+* Into the Blue (Название / Квест)
+* Familiar Faces (Название / Квест)
+* Devourer of Worlds (Название / Квест)
+* Black and the White (Название / Квест)
+* Bolt, Chain, and Island (Название / Квест)
+* A Difference of Opinion (Название / Квест)
+* One Good Turn (Название / Квест)
+* An Engineering Enterprise (Название / Квест)
+* Aetherial Trail (Название / Квест)
+* Lost in the Lifestream (Название / Квест)
+* Tataru's Surprise (Название / Квест)
+* Onward to Sharlayan (Название / Квест)
+* A Great New Nation (Название / Квест)
+* Golems Begone (Название / Квест)
+* An Illuminati Incident (Название / Квест)
+* Leaving Idyllshire (Название / Квест)
+* Matoya's Cave (Название / Квест)
+* Forbidden Knowledge (Название / Квест)
+* An Eye for Aether (Название / Квест)
+* Hour of Departure (Название / Квест)
+* The First Flight of the Excelsior (Название / Квест)
+* Systematic Exploration (Название / Квест)
+* In Node We Trust (Название / Квест)
+* Chimerical Maintenance (Название / Квест)
+* Close Encounters of the VIth Kind (Название / Квест)
+* Fetters of Lament (Название / Квест)
+* Heavensward (Название / Квест)
 ## 3.1 - As Goes Light, So Goes Darkness
-* An Uncertain Future
-* Breaking the Cycle
-* Another Time, Another Place
-* In the Eye of the Beholder
-* A Little Slow, a Little Late
-* Dreams of the Lost
-* Against the Dying of the Light
-* As Goes Light, So Goes Darkness
+* An Uncertain Future (Название / Квест)
+* Breaking the Cycle (Название / Квест)
+* Another Time, Another Place (Название / Квест)
+* In the Eye of the Beholder (Название / Квест)
+* A Little Slow, a Little Late (Название / Квест)
+* Dreams of the Lost (Название / Квест)
+* Against the Dying of the Light (Название / Квест)
+* As Goes Light, So Goes Darkness (Название / Квест)
 ## 3.2 - Gears of the Change
-* As It Once Was
-* The Word of the Mother
-* This War of Ours
-* Staunch Conviction
-* Once More, a Favor
-* For Those We Have Lost
-* Consequences
-* Choices
-* A Spectacle for the Ages
-* For Those We Can Yet Save
-* Causes and Costs
+* As It Once Was (Название / Квест)
+* The Word of the Mother (Название / Квест)
+* This War of Ours (Название / Квест)
+* Staunch Conviction (Название / Квест)
+* Once More, a Favor (Название / Квест)
+* For Those We Have Lost (Название / Квест)
+* Consequences (Название / Квест)
+* Choices (Название / Квест)
+* A Spectacle for the Ages (Название / Квест)
+* For Those We Can Yet Save (Название / Квест)
+* Causes and Costs (Название / Квест)
 ## 3.3 - Revenge of the Horde
-* The Man Within
-* An Ally for Ishgard
-* Winning Over the Wyrm
-* An End to the Song
-* Heroes of the Hour
-* Litany of Peace
+* The Man Within (Название / Квест)
+* An Ally for Ishgard (Название / Квест)
+* Winning Over the Wyrm (Название / Квест)
+* An End to the Song (Название / Квест)
+* Heroes of the Hour (Название / Квест)
+* Litany of Peace (Название / Квест)
 ## 3.4 - Soul Surrender
-* Promises Kept
-* Shadows of the First
-* Two Sides of a Coin
-* Unlikely Allies
-* The Beast That Mourned at the Heart of the Mountain
-* Beneath a Star-filled Sky
-* When We Were Free
-* Honorable Heroes
-* One Life for One World
-* An Ending to Mark a New Beginning
+* Promises Kept (Название / Квест)
+* Shadows of the First (Название / Квест)
+* Two Sides of a Coin (Название / Квест)
+* Unlikely Allies (Название / Квест)
+* The Beast That Mourned at the Heart of the Mountain (Название / Квест)
+* Beneath a Star-filled Sky (Название / Квест)
+* When We Were Free (Название / Квест)
+* Honorable Heroes (Название / Квест)
+* One Life for One World (Название / Квест)
+* An Ending to Mark a New Beginning (Название / Квест)
 ## 3.5 - The Far Edge of Fate
 ### Часть 1
-* Tidings from Gyr Abania
-* An Envoy for Ishgard
-* An Allied Decision
-* Griffin, Griffin on the Wall
-* Louisoix's Finest Student
+* Tidings from Gyr Abania (Название / Квест)
+* An Envoy for Ishgard (Название / Квест)
+* An Allied Decision (Название / Квест)
+* Griffin, Griffin on the Wall (Название / Квест)
+* Louisoix's Finest Student (Название / Квест)
 ### Часть 2
-* The Obvious Solution
-* The Greater Obeisance
-* Fly Free, My Pretty
-* The Far Edge of Fate
+* The Obvious Solution (Название / Квест)
+* The Greater Obeisance (Название / Квест)
+* Fly Free, My Pretty (Название / Квест)
+* The Far Edge of Fate (Название / Квест)
 # 4.0 - Stormblood
-* Beyond the Great Wall
-* Lyse Takes the Lead
-* The Promise of a New Beginning
-* A Haven for the Bold
-* A Bargain Struck
+* Beyond the Great Wall (Название / Квест)
+* Lyse Takes the Lead (Название / Квест)
+* The Promise of a New Beginning (Название / Квест)
+* A Haven for the Bold (Название / Квест)
+* A Bargain Struck (Название / Квест)
 ### Цепочка квестов от M'naago
-* A Friend of a Friend in Need
-* Signed, Sealed, to Be Delivered
-* Best Served with Cold Steel
-* Let Fill Your Hearts with Pride
+* A Friend of a Friend in Need (Название / Квест)
+* Signed, Sealed, to Be Delivered (Название / Квест)
+* Best Served with Cold Steel (Название / Квест)
+* Let Fill Your Hearts with Pride (Название / Квест)
 ### Цепочка квестов от Meffrid
-* A Familiar Face Forgotten
-* The Prodigal Daughter
-* Hard Country
-* Death by a Thousand Rocks
-* A Life More Ordinary
-* The Color of Angry Qiqirn
-* The Black Wolf's Pups
-* Homeward Bound
+* A Familiar Face Forgotten (Название / Квест)
+* The Prodigal Daughter (Название / Квест)
+* Hard Country (Название / Квест)
+* Death by a Thousand Rocks (Название / Квест)
+* A Life More Ordinary (Название / Квест)
+* The Color of Angry Qiqirn (Название / Квест)
+* The Black Wolf's Pups (Название / Квест)
+* Homeward Bound (Название / Квест)
 ### Продолжение
-* Where Men Go as One
-* Future Rust, Future Dust
-* A Dash of Green
-* Ye Wayward Brothers
-* Token of Faith
-* Crossing the Velodyna
-* In Crimson It Began
-* The Fires Fade
-* Bereft of Hearth and Home
-* Divide and Conquer
-* Lies, Damn Lies, and Pirates
-* Tales from the Far East
-* Not without Incident
-* The Man from Ul'dah
-* Where the Streets Are Paved with Koban
-* By the Grace of Lord Lolorito
-* A Good Samurai Is Hard to Find
-* It's Probably a Trap
-* Making the Catfish Sing
-* Once More, to the Ruby Sea
-* Open Water
-* Boys with Boats
-* To Bend with the Wind
-* Confederate Consternation
-* The Solace of the Sea
-* The Arrows of Misfortune
-* The Last Voyage
-* Alisaie's Stones
-* Under the Sea
-* Of Kojin and Kami
-* In Soroban We Trust
-* Forever and Ever Apart
-* In Darkness the Magatama Dreams
-* The Whims of the Divine
-* Breaking and Delivering
-* The Lord of the Revel
-* Tide Goes in, Imperials Go Out
-* A Silence in Three Parts
-* Life after Doma
-* A Glimpse of Madness
-* The Stubborn Remainder
-* The Ones We Leave Behind
-* A New Ruby Tithe
-* The Will to Live
-* Daughter of the Deep
-* Path of No Return
-* The Time between the Seconds
-* All the Little Angels
-* Here There Be Xaela
-* The Search for Lord Hien
-* A Season for War
-* An Impossible Dream
-* Stars in the Dark
-* A Warrior's Welcome
-* The Heart of Nations
-* A Trial Before the Trial
-* In the Footsteps of Bardam the Brave
-* The Children of Azim
-* The Labors of Magnai
-* For Love of the Moon
-* Sworn Enemies of the Sun
-* The Undying Ones
-* A Final Peace
-* As the Gods Will
-* Naadam
-* Glory to the Khagan
-* In Crimson They Walked
-* The Hour of Reckoning
-* The Room Where It Happened
-* How Tataru Got Her Groove Back
-* Seeds of Despair
-* The Limits of Our Endurance
-* Broken Steel, Broken Men
-* The Doma Within
-* On the Eve of Destiny
-* The Die Is Cast
-* The World Turned Upside Down
-* A Swift and Secret Departure
-* While You Were Away
-* Rhalgr's Beacon
-* The Fortunes of War
-* Rising Fortunes, Rising Spirits
-* The Lure of the Dream
-* The Lady of Bliss
-* The Silence of the Gods
-* The First of Many
-* Strong and Unified
-* Hells Open
-* Heavens Weep
-* The Road Home
-* For the Living and the Dead
-* Above the Churning Waters
-* The Path Forward
-* With Tired Hands We Toil
-* Where Courage Endures
-* The Price of Freedom
-* Raubahn's Invitation
-* Liberty or Death
-* The Lady in Red
-* Upon the Great Loch's Shore
-* The Key to Victory
-* The Resonant
-* The Legacy of Our Fathers
-* The Measure of His Reach
-* Stormblood
+* Where Men Go as One (Название / Квест)
+* Future Rust, Future Dust (Название / Квест)
+* A Dash of Green (Название / Квест)
+* Ye Wayward Brothers (Название / Квест)
+* Token of Faith (Название / Квест)
+* Crossing the Velodyna (Название / Квест)
+* In Crimson It Began (Название / Квест)
+* The Fires Fade (Название / Квест)
+* Bereft of Hearth and Home (Название / Квест)
+* Divide and Conquer (Название / Квест)
+* Lies, Damn Lies, and Pirates (Название / Квест)
+* Tales from the Far East (Название / Квест)
+* Not without Incident (Название / Квест)
+* The Man from Ul'dah (Название / Квест)
+* Where the Streets Are Paved with Koban (Название / Квест)
+* By the Grace of Lord Lolorito (Название / Квест)
+* A Good Samurai Is Hard to Find (Название / Квест)
+* It's Probably a Trap (Название / Квест)
+* Making the Catfish Sing (Название / Квест)
+* Once More, to the Ruby Sea (Название / Квест)
+* Open Water (Название / Квест)
+* Boys with Boats (Название / Квест)
+* To Bend with the Wind (Название / Квест)
+* Confederate Consternation (Название / Квест)
+* The Solace of the Sea (Название / Квест)
+* The Arrows of Misfortune (Название / Квест)
+* The Last Voyage (Название / Квест)
+* Alisaie's Stones (Название / Квест)
+* Under the Sea (Название / Квест)
+* Of Kojin and Kami (Название / Квест)
+* In Soroban We Trust (Название / Квест)
+* Forever and Ever Apart (Название / Квест)
+* In Darkness the Magatama Dreams (Название / Квест)
+* The Whims of the Divine (Название / Квест)
+* Breaking and Delivering (Название / Квест)
+* The Lord of the Revel (Название / Квест)
+* Tide Goes in, Imperials Go Out (Название / Квест)
+* A Silence in Three Parts (Название / Квест)
+* Life after Doma (Название / Квест)
+* A Glimpse of Madness (Название / Квест)
+* The Stubborn Remainder (Название / Квест)
+* The Ones We Leave Behind (Название / Квест)
+* A New Ruby Tithe (Название / Квест)
+* The Will to Live (Название / Квест)
+* Daughter of the Deep (Название / Квест)
+* Path of No Return (Название / Квест)
+* The Time between the Seconds (Название / Квест)
+* All the Little Angels (Название / Квест)
+* Here There Be Xaela (Название / Квест)
+* The Search for Lord Hien (Название / Квест)
+* A Season for War (Название / Квест)
+* An Impossible Dream (Название / Квест)
+* Stars in the Dark (Название / Квест)
+* A Warrior's Welcome (Название / Квест)
+* The Heart of Nations (Название / Квест)
+* A Trial Before the Trial (Название / Квест)
+* In the Footsteps of Bardam the Brave (Название / Квест)
+* The Children of Azim (Название / Квест)
+* The Labors of Magnai (Название / Квест)
+* For Love of the Moon (Название / Квест)
+* Sworn Enemies of the Sun (Название / Квест)
+* The Undying Ones (Название / Квест)
+* A Final Peace (Название / Квест)
+* As the Gods Will (Название / Квест)
+* Naadam (Название / Квест)
+* Glory to the Khagan (Название / Квест)
+* In Crimson They Walked (Название / Квест)
+* The Hour of Reckoning (Название / Квест)
+* The Room Where It Happened (Название / Квест)
+* How Tataru Got Her Groove Back (Название / Квест)
+* Seeds of Despair (Название / Квест)
+* The Limits of Our Endurance (Название / Квест)
+* Broken Steel, Broken Men (Название / Квест)
+* The Doma Within (Название / Квест)
+* On the Eve of Destiny (Название / Квест)
+* The Die Is Cast (Название / Квест)
+* The World Turned Upside Down (Название / Квест)
+* A Swift and Secret Departure (Название / Квест)
+* While You Were Away (Название / Квест)
+* Rhalgr's Beacon (Название / Квест)
+* The Fortunes of War (Название / Квест)
+* Rising Fortunes, Rising Spirits (Название / Квест)
+* The Lure of the Dream (Название / Квест)
+* The Lady of Bliss (Название / Квест)
+* The Silence of the Gods (Название / Квест)
+* The First of Many (Название / Квест)
+* Strong and Unified (Название / Квест)
+* Hells Open (Название / Квест)
+* Heavens Weep (Название / Квест)
+* The Road Home (Название / Квест)
+* For the Living and the Dead (Название / Квест)
+* Above the Churning Waters (Название / Квест)
+* The Path Forward (Название / Квест)
+* With Tired Hands We Toil (Название / Квест)
+* Where Courage Endures (Название / Квест)
+* The Price of Freedom (Название / Квест)
+* Raubahn's Invitation (Название / Квест)
+* Liberty or Death (Название / Квест)
+* The Lady in Red (Название / Квест)
+* Upon the Great Loch's Shore (Название / Квест)
+* The Key to Victory (Название / Квест)
+* The Resonant (Название / Квест)
+* The Legacy of Our Fathers (Название / Квест)
+* The Measure of His Reach (Название / Квест)
+* Stormblood (Название / Квест)
 ## 4.1 - The Legend Returns
-* Arenvald's Adventure
-* The Darkness Below
-* The Mad King's Trove
-* The Butcher's Blood
-* Echoes of an Echo
-* A Sultana's Strings
-* A Sultana's Duty
-* A Sultana's Resolve
-* Securing the Saltery
-* A Blissful Arrival
-* Return of the Bull
+* Arenvald's Adventure (Название / Квест)
+* The Darkness Below (Название / Квест)
+* The Mad King's Trove (Название / Квест)
+* The Butcher's Blood (Название / Квест)
+* Echoes of an Echo (Название / Квест)
+* A Sultana's Strings (Название / Квест)
+* A Sultana's Duty (Название / Квест)
+* A Sultana's Resolve (Название / Квест)
+* Securing the Saltery (Название / Квест)
+* A Blissful Arrival (Название / Квест)
+* Return of the Bull (Название / Квест)
 ## 4.2 - Rise of a New Sun
-* Tidings from the East
-* The Sword in the Store
-* Hope on the Waves
-* Elation and Trepidation
-* Storm on the Horizon
-* His Forgotten Home
-* A Guilty Conscience
-* Rise of a New Sun
+* Tidings from the East (Название / Квест)
+* The Sword in the Store (Название / Квест)
+* Hope on the Waves (Название / Квест)
+* Elation and Trepidation (Название / Квест)
+* Storm on the Horizon (Название / Квест)
+* His Forgotten Home (Название / Квест)
+* A Guilty Conscience (Название / Квест)
+* Rise of a New Sun (Название / Квест)
 ## 4.3 - Under the Moonlight
-* Gosetsu and Tsuyu
-* Gone Like the Morning Dew
-* Fruits of Her Labor
-* Conscripts and Contingencies
-* The Primary Agreement
-* Under the Moonlight
-* Emissary of the Dawn
+* Gosetsu and Tsuyu (Название / Квест)
+* Gone Like the Morning Dew (Название / Квест)
+* Fruits of Her Labor (Название / Квест)
+* Conscripts and Contingencies (Название / Квест)
+* The Primary Agreement (Название / Квест)
+* Under the Moonlight (Название / Квест)
+* Emissary of the Dawn (Название / Квест)
 ## 4.4 - Prelude in Violet
-* Sisterly Act
-* Feel the Burn
-* Shadows in the Empire
-* A Power in Slumber
-* The Will of the Moon
-* The Call
-* Prelude in Violet
+* Sisterly Act (Название / Квест)
+* Feel the Burn (Название / Квест)
+* Shadows in the Empire (Название / Квест)
+* A Power in Slumber (Название / Квест)
+* The Will of the Moon (Название / Квест)
+* The Call (Название / Квест)
+* Prelude in Violet (Название / Квест)
 ## 4.5 - A Requiem for Heroes
 ### Часть 1
-* Soul Searching
-* A Defector's Tidings
-* Seiryu's Wall
-* Parley on the Front Lines
-* The Face of War
+* Soul Searching (Название / Квест)
+* A Defector's Tidings (Название / Квест)
+* Seiryu's Wall (Название / Квест)
+* Parley on the Front Lines (Название / Квест)
+* The Face of War (Название / Квест)
 ### Часть 2
-* A Brief Reprieve
-* A Requiem for Heroes
+* A Brief Reprieve (Название / Квест)
+* A Requiem for Heroes (Название / Квест)
 # 5.0 - Shadowbringers
-* The Syrcus Trench
-* City of the First
-* Travelers of Norvrandt
-* In Search of Alphinaud
-* In Search of Alisaie
+* The Syrcus Trench (Название / Квест)
+* City of the First (Название / Квест)
+* Travelers of Norvrandt (Название / Квест)
+* In Search of Alphinaud (Название / Квест)
+* In Search of Alisaie (Название / Квест)
 ### Цепочка квестов Альфино / Alphinaud
-* A Still Tide
-* Open Arms, Closed Gate
-* A Fickle Existence
-* City of Final Pleasures
-* Free to Sightsee
-* A Taste of Honey
-* A Blessed Instrument
-* Emergent Splendor
+* A Still Tide (Название / Квест)
+* Open Arms, Closed Gate (Название / Квест)
+* A Fickle Existence (Название / Квест)
+* City of Final Pleasures (Название / Квест)
+* Free to Sightsee (Название / Квест)
+* A Taste of Honey (Название / Квест)
+* A Blessed Instrument (Название / Квест)
+* Emergent Splendor (Название / Квест)
 ### Цепочка квестов Ализэ / Alisaie
-* City of the Mord
-* Working Off the Meal
-* A Desert Crossing
-* Following in Her Footprints
-* Culling Their Ranks
-* A Purchase of Fruit
-* The Time Left to Us
-* Tears on the Sand
+* City of the Mord (Название / Квест)
+* Working Off the Meal (Название / Квест)
+* A Desert Crossing (Название / Квест)
+* Following in Her Footprints (Название / Квест)
+* Culling Their Ranks (Название / Квест)
+* A Purchase of Fruit (Название / Квест)
+* The Time Left to Us (Название / Квест)
+* Tears on the Sand (Название / Квест)
 ### Продолжение
-* The Lightwardens
-* Warrior of Darkness
-* An Unwelcome Guest
-* The Crystarium's Resolve
-* Logistics of War
-* The Oracle of Light
-* Il Mheg, the Faerie Kingdom
-* Sul Uin's Request
-* Ys Iala's Errand
-* Oul Sigun's Plea
-* Unto the Truth
-* Courting Cooperation
-* The Key to the Castle
-* A Visit to the Nu Mou
-* A Fitting Payment
-* Spore Sweeper
-* The Lawless Ones
-* The Elder's Answer
-* A Resounding Roar
-* Memento of a Friend
-* Acht-la Ormh Inn
-* The Wheel Turns
-* A Party Soon Divided
-* A Little Faith
-* Into the Dark
-* A Day in the Neighborhood
-* A Helping Hand
-* Lost but Not Forgotten
-* Saying Good-bye
-* Stirring up Trouble
-* A Beeautiful Plan
-* An Unwanted Proposal
-* Put to the Proof
-* Into the Wood
-* Top of the Tree
-* Look to the Stars
-* Mi Casa, Toupasa
-* Legend of the Not-so-hidden Temple
-* The Aftermath
-* In Good Faith
-* The Burden of Knowledge
-* Bearing With It
-* Out of the Wood
-* When It Rains
-* Word from On High
-* Small Favors
-* The Best Way Out
-* Free Trade
-* The Trolley Problem
-* Rust and Ruin
-* On Track
-* Down for Maintenance
-* The Truth Hurts
-* A Convenient Distraction
-* A Dirty Job
-* Have a Heart
-* Full Steam Ahead
-* Crossroads
-* A Fresh Start
-* More than a Hunch
-* Return to Eulmore
-* A Feast of Lies
-* Paradise Fallen
-* The Ladder
-* The View from Above
-* In Mt. Gulg's Shadow
-* A Gigantic Undertaking
-* Meet the Tholls
-* A-Digging We Will Go
-* The Duergar's Tewel
-* Rich Veins of Hope
-* That None Shall Ever Again
-* A Breath of Respite
-* Extinguishing the Last Light
-* Reassuring the Masses
-* In His Garden
-* The Unbroken Thread
-* To Storm-tossed Seas
-* Waiting in the Depths
-* City of the Ancients
-* The Light of Inspiration
-* The Illuminated Land
-* The End of a World
-* A Greater Purpose
-* Shadowbringers
+* The Lightwardens (Название / Квест)
+* Warrior of Darkness (Название / Квест)
+* An Unwelcome Guest (Название / Квест)
+* The Crystarium's Resolve (Название / Квест)
+* Logistics of War (Название / Квест)
+* The Oracle of Light (Название / Квест)
+* Il Mheg, the Faerie Kingdom (Название / Квест)
+* Sul Uin's Request (Название / Квест)
+* Ys Iala's Errand (Название / Квест)
+* Oul Sigun's Plea (Название / Квест)
+* Unto the Truth (Название / Квест)
+* Courting Cooperation (Название / Квест)
+* The Key to the Castle (Название / Квест)
+* A Visit to the Nu Mou (Название / Квест)
+* A Fitting Payment (Название / Квест)
+* Spore Sweeper (Название / Квест)
+* The Lawless Ones (Название / Квест)
+* The Elder's Answer (Название / Квест)
+* A Resounding Roar (Название / Квест)
+* Memento of a Friend (Название / Квест)
+* Acht-la Ormh Inn (Название / Квест)
+* The Wheel Turns (Название / Квест)
+* A Party Soon Divided (Название / Квест)
+* A Little Faith (Название / Квест)
+* Into the Dark (Название / Квест)
+* A Day in the Neighborhood (Название / Квест)
+* A Helping Hand (Название / Квест)
+* Lost but Not Forgotten (Название / Квест)
+* Saying Good-bye (Название / Квест)
+* Stirring up Trouble (Название / Квест)
+* A Beeautiful Plan (Название / Квест)
+* An Unwanted Proposal (Название / Квест)
+* Put to the Proof (Название / Квест)
+* Into the Wood (Название / Квест)
+* Top of the Tree (Название / Квест)
+* Look to the Stars (Название / Квест)
+* Mi Casa, Toupasa (Название / Квест)
+* Legend of the Not-so-hidden Temple (Название / Квест)
+* The Aftermath (Название / Квест)
+* In Good Faith (Название / Квест)
+* The Burden of Knowledge (Название / Квест)
+* Bearing With It (Название / Квест)
+* Out of the Wood (Название / Квест)
+* When It Rains (Название / Квест)
+* Word from On High (Название / Квест)
+* Small Favors (Название / Квест)
+* The Best Way Out (Название / Квест)
+* Free Trade (Название / Квест)
+* The Trolley Problem (Название / Квест)
+* Rust and Ruin (Название / Квест)
+* On Track (Название / Квест)
+* Down for Maintenance (Название / Квест)
+* The Truth Hurts (Название / Квест)
+* A Convenient Distraction (Название / Квест)
+* A Dirty Job (Название / Квест)
+* Have a Heart (Название / Квест)
+* Full Steam Ahead (Название / Квест)
+* Crossroads (Название / Квест)
+* A Fresh Start (Название / Квест)
+* More than a Hunch (Название / Квест)
+* Return to Eulmore (Название / Квест)
+* A Feast of Lies (Название / Квест)
+* Paradise Fallen (Название / Квест)
+* The Ladder (Название / Квест)
+* The View from Above (Название / Квест)
+* In Mt. Gulg's Shadow (Название / Квест)
+* A Gigantic Undertaking (Название / Квест)
+* Meet the Tholls (Название / Квест)
+* A-Digging We Will Go (Название / Квест)
+* The Duergar's Tewel (Название / Квест)
+* Rich Veins of Hope (Название / Квест)
+* That None Shall Ever Again (Название / Квест)
+* A Breath of Respite (Название / Квест)
+* Extinguishing the Last Light (Название / Квест)
+* Reassuring the Masses (Название / Квест)
+* In His Garden (Название / Квест)
+* The Unbroken Thread (Название / Квест)
+* To Storm-tossed Seas (Название / Квест)
+* Waiting in the Depths (Название / Квест)
+* City of the Ancients (Название / Квест)
+* The Light of Inspiration (Название / Квест)
+* The Illuminated Land (Название / Квест)
+* The End of a World (Название / Квест)
+* A Greater Purpose (Название / Квест)
+* Shadowbringers (Название / Квест)
 ## 5.1 - Vows of Virtue, Deeds of Cruelty
-* Shaken Resolve
-* A Grand Adventure
-* A Welcome Guest
-* Good for the Soul
-* Nowhere to Turn
-* A Notable Absence
-* For the People
-* Finding Good Help
-* Moving Forward
-* Vows of Virtue, Deeds of Cruelty
+* Shaken Resolve (Название / Квест)
+* A Grand Adventure (Название / Квест)
+* A Welcome Guest (Название / Квест)
+* Good for the Soul (Название / Квест)
+* Nowhere to Turn (Название / Квест)
+* A Notable Absence (Название / Квест)
+* For the People (Название / Квест)
+* Finding Good Help (Название / Квест)
+* Moving Forward (Название / Квест)
+* Vows of Virtue, Deeds of Cruelty (Название / Квест)
 ## 5.2 - Echoes of a Fallen Start
-* Old Enemies, New Threats
-* The Way Home
-* Seeking Counsel
-* Facing the Truth
-* A Sleep Disturbed
-* An Old Friend
-* Deep Designs
-* A Whale's Tale
-* Beneath the Surface
-* Echoes of a Fallen Star
+* Old Enemies, New Threats (Название / Квест)
+* The Way Home (Название / Квест)
+* Seeking Counsel (Название / Квест)
+* Facing the Truth (Название / Квест)
+* A Sleep Disturbed (Название / Квест)
+* An Old Friend (Название / Квест)
+* Deep Designs (Название / Квест)
+* A Whale's Tale (Название / Квест)
+* Beneath the Surface (Название / Квест)
+* Echoes of a Fallen Star (Название / Квест)
 ## 5.3 - Reflections in Crystal
-* In the Name of the Light
-* Heroic Dreams
-* Fraying Threads
-* Food for the Soul
-* Faded Memories
-* Etched in the Stars
-* The Converging Light
-* Hope's Confluence
-* Nothing Unsaid
-* The Journey Continues
-* Unto the Morrow
-* Reflections in Crystal
+* In the Name of the Light (Название / Квест)
+* Heroic Dreams (Название / Квест)
+* Fraying Threads (Название / Квест)
+* Food for the Soul (Название / Квест)
+* Faded Memories (Название / Квест)
+* Etched in the Stars (Название / Квест)
+* The Converging Light (Название / Квест)
+* Hope's Confluence (Название / Квест)
+* Nothing Unsaid (Название / Квест)
+* The Journey Continues (Название / Квест)
+* Unto the Morrow (Название / Квест)
+* Reflections in Crystal (Название / Квест)
 ## 5.4 - Future Rewritten
-* Alisaie's Quest
-* The Wisdom of Allag
-* Reviving the Legacy
-* Forget Us Not
-* Like Master, Like Pupil
-* The Admiral's Resolve
-* The Search for Sicard
-* On Rough Seas
-* The Great Ship Vylbrand
-* Futures Rewritten
+* Alisaie's Quest (Название / Квест)
+* The Wisdom of Allag (Название / Квест)
+* Reviving the Legacy (Название / Квест)
+* Forget Us Not (Название / Квест)
+* Like Master, Like Pupil (Название / Квест)
+* The Admiral's Resolve (Название / Квест)
+* The Search for Sicard (Название / Квест)
+* On Rough Seas (Название / Квест)
+* The Great Ship Vylbrand (Название / Квест)
+* Futures Rewritten (Название / Квест)
 ## 5.5 - Death Unto Dawn
 ### Часть 1
 * Unto the Breach 		
-* Here Be Dragons
+* Here Be Dragons (Название / Квест)
 * Righteous Indignation 		
-* For Vengeance
-* The Flames of War
-* When the Dust Settles
+* For Vengeance (Название / Квест)
+* The Flames of War (Название / Квест)
+* When the Dust Settles (Название / Квест)
 ### Часть 2
-* The Company We Keep
-* On Official Business
-* Death Unto Dawn
+* The Company We Keep (Название / Квест)
+* On Official Business (Название / Квест)
+* Death Unto Dawn (Название / Квест)
 # 6.0 - Endwalker
-* The Next Ship to Sail
-* Old Sharlayan, New to You
+* The Next Ship to Sail (Название / Квест)
+* Old Sharlayan, New to You (Название / Квест)
 ### Цепочка квестов в Шарлаяне / Sharlayan
-* Hitting the Books
-* A Seat at the Last Stand
-* A Labyrinthine Descent
-* Glorified Ratcatcher
-* Deeper into the Maze
-* The Medial Circuit
-* The Full Report, Warts and All
-* A Guide of Sorts
-* Estate Visitor
-### Цепочка квестов в Тавнейре / Thavnair
-* For Thavnair Bound
-* On Low Tide
-* A Fisherman’s Friend
-* House of Divinities
-* The Great Work
-* Shadowed Footsteps
-* A Boy’s Errand
-* Tipping the Scale
-* The Satrap of Radz-at-Han
+* Hitting the Books (Название / Квест)
+* A Seat at the Last Stand (Название / Квест)
+* A Labyrinthine Descent (Название / Квест)
+* Glorified Ratcatcher (Название / Квест)
+* Deeper into the Maze (Название / Квест)
+* The Medial Circuit (Название / Квест)
+* The Full Report, Warts and All (Название / Квест)
+* A Guide of Sorts (Название / Квест)
+* Estate Visitor (Название / Квест)
+### Цепочка квестов в Тавнэйре / Thavnair
+* For Thavnair Bound (Название / Квест)
+* On Low Tide (Название / Квест)
+* A Fisherman’s Friend (Название / Квест)
+* House of Divinities (Название / Квест)
+* The Great Work (Название / Квест)
+* Shadowed Footsteps (Название / Квест)
+* A Boy’s Errand (Название / Квест)
+* Tipping the Scale (Название / Квест)
+* The Satrap of Radz-at-Han (Название / Квест)
 ### Продолжение
-* In the Dark of the Tower
-* The Jewel of Thavnair
-* The Color of Joy
-* Sound the Bell, School’s In
-* A Capital Idea
-* Best of the Best
-* A Frosty Reception
-* Tracks in the Snow
-* How the Mighty Are Fallen
-* At the End of the Trail
-* A Way Forward
-* The Last Bastion
-* Personae non Gratae
-* His Park Materials
-* No Good Deed
-* Alea lacta Est
-* Strange Bedfellows
-* In from the Cold
-* Gateway of the Gods
-* A Trip to the Moon
-* Sea of Sorrows
-* The Martyr
-* In Shadow’s Wake
-* Helping Hands
-* A Harey Situation
-* A Taste of the Moon
-* Styled a Hero
-* All’s Vale That Endsvale
-* Back to Old Tricks
-* Setting Things Straight
-* Heart of the Matter
-* Returning Home
-* Skies Aflame
-* The Blasphemy Unmasked
-* Amidst the Apocalypse
-* Beyond the Depths of Despair
-* That We Might Live
-* When All Hope Seems Lost
-* Warm Hearts, Rekindled Hopes
-* Simple Pleasures
-* Under His Wing
-* At World’s End
-* Return to the Crystarium
-* Hope Upon a Flower
-* Petalouda Hunt
-* In Search of Hermes
-* Ponder, Warrant, Cherish, Welcome
-* Lives Apart
-* Their Greatest Contribution
-* Aether to Aether
-* A Sentimental Gift
-* Verdict and Execution
-* Travelers at the Crossroads
-* A Past, Not Yet Come to Pass
-* Witness to the Spectacle
-* Worthy of His Back
-* A Flower upon Your Return
-* Hunger in the Garden
-* Words without Sound
-* Follow, Wander, Stumble, Listen
-* Caging the Messenger
-* Thou Must Live, Die, and Know
-* As the Heavens Burn
-* Outside Help
-* Going Underground
-* No Job Too Small
-* Wise Guides
-* Agriculture Shock
-* Sage Council
-* Hither and Yarns
-* Once Forged
-* Bonds of Adamant(ite)
-* Her Children, One and All
-* A Bold Decision
-* Friends Gathered
-* Unto the Heavens
-* A §trαnge New World
-* On Burdεned ωings
-* A Test of Wιll
-* Roads Pαved││Sacri┣ice
-* F//εsh AbanΔon┨Δ
-* Where Kn∞wledge Leads
-* Vic┨οry ̈ ̈ ̈╳, │̆││ε Lost
-* ┣┨̈//̈ No┨ΦounΔ•••
-* Hello, World
-* Forge Ahead
-* You’re Not Alone
-* Endwalker
+* In the Dark of the Tower (Название / Квест)
+* The Jewel of Thavnair (Название / Квест)
+* The Color of Joy (Название / Квест)
+* Sound the Bell, School’s In (Название / Квест)
+* A Capital Idea (Название / Квест)
+* Best of the Best (Название / Квест)
+* A Frosty Reception (Название / Квест)
+* Tracks in the Snow (Название / Квест)
+* How the Mighty Are Fallen (Название / Квест)
+* At the End of the Trail (Название / Квест)
+* A Way Forward (Название / Квест)
+* The Last Bastion (Название / Квест)
+* Personae non Gratae (Название / Квест)
+* His Park Materials (Название / Квест)
+* No Good Deed (Название / Квест)
+* Alea lacta Est (Название / Квест)
+* Strange Bedfellows (Название / Квест)
+* In from the Cold (Название / Квест)
+* Gateway of the Gods (Название / Квест)
+* A Trip to the Moon (Название / Квест)
+* Sea of Sorrows (Название / Квест)
+* The Martyr (Название / Квест)
+* In Shadow’s Wake (Название / Квест)
+* Helping Hands (Название / Квест)
+* A Harey Situation (Название / Квест)
+* A Taste of the Moon (Название / Квест)
+* Styled a Hero (Название / Квест)
+* All’s Vale That Endsvale (Название / Квест)
+* Back to Old Tricks (Название / Квест)
+* Setting Things Straight (Название / Квест)
+* Heart of the Matter (Название / Квест)
+* Returning Home (Название / Квест)
+* Skies Aflame (Название / Квест)
+* The Blasphemy Unmasked (Название / Квест)
+* Amidst the Apocalypse (Название / Квест)
+* Beyond the Depths of Despair (Название / Квест)
+* That We Might Live (Название / Квест)
+* When All Hope Seems Lost (Название / Квест)
+* Warm Hearts, Rekindled Hopes (Название / Квест)
+* Simple Pleasures (Название / Квест)
+* Under His Wing (Название / Квест)
+* At World’s End (Название / Квест)
+* Return to the Crystarium (Название / Квест)
+* Hope Upon a Flower (Название / Квест)
+* Petalouda Hunt (Название / Квест)
+* In Search of Hermes (Название / Квест)
+* Ponder, Warrant, Cherish, Welcome (Название / Квест)
+* Lives Apart (Название / Квест)
+* Their Greatest Contribution (Название / Квест)
+* Aether to Aether (Название / Квест)
+* A Sentimental Gift (Название / Квест)
+* Verdict and Execution (Название / Квест)
+* Travelers at the Crossroads (Название / Квест)
+* A Past, Not Yet Come to Pass (Название / Квест)
+* Witness to the Spectacle (Название / Квест)
+* Worthy of His Back (Название / Квест)
+* A Flower upon Your Return (Название / Квест)
+* Hunger in the Garden (Название / Квест)
+* Words without Sound (Название / Квест)
+* Follow, Wander, Stumble, Listen (Название / Квест)
+* Caging the Messenger (Название / Квест)
+* Thou Must Live, Die, and Know (Название / Квест)
+* As the Heavens Burn (Название / Квест)
+* Outside Help (Название / Квест)
+* Going Underground (Название / Квест)
+* No Job Too Small (Название / Квест)
+* Wise Guides (Название / Квест)
+* Agriculture Shock (Название / Квест)
+* Sage Council (Название / Квест)
+* Hither and Yarns (Название / Квест)
+* Once Forged (Название / Квест)
+* Bonds of Adamant(ite) (Название / Квест)
+* Her Children, One and All (Название / Квест)
+* A Bold Decision (Название / Квест)
+* Friends Gathered (Название / Квест)
+* Unto the Heavens (Название / Квест)
+* A §trαnge New World (Название / Квест)
+* On Burdεned ωings (Название / Квест)
+* A Test of Wιll (Название / Квест)
+* Roads Pαved││Sacri┣ice (Название / Квест)
+* F//εsh AbanΔon┨Δ (Название / Квест)
+* Where Kn∞wledge Leads (Название / Квест)
+* Vic┨οry ̈ ̈ ̈╳, │̆││ε Lost (Название / Квест)
+* ┣┨̈//̈ No┨ΦounΔ••• (Название / Квест)
+* Hello, World (Название / Квест)
+* Forge Ahead (Название / Квест)
+* You’re Not Alone (Название / Квест)
+* Endwalker (Название / Квест)
 ## 6.1 - Newfound Adventure
 To be released...
