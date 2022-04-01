@@ -57,7 +57,7 @@
 ### Лимса Ломинса / Limsa Lominsa
 * Пролог
 	* Новый авантюрист – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-mansea000_00541/)
-	* Авантюрист, переживший 1.0 – ([Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-mansea050_00542/)
+	* Авантюрист, переживший 1.0 – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-mansea050_00542/)
 	* [Перед первым квестом](https://host6450.hnt.ru/projects/ffxiv-translation/opening-openinglimsalominsa/)
 * Close to Home ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=b18c4ba96f14ad9c&sort_by=timestamp)):
 	* Мародёр – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-mansea002_00108/)
