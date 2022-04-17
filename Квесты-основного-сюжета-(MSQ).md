@@ -3,6 +3,7 @@
 **Внимание! Эта страница содержит названия всех квестов главного сюжета. Некоторые из них содержат в себе спойлеры.**
 
 ### Правила перевода
+
 * Названия квестов:
   * Помним, что в русском языке не принято писать в названиях каждое слово с большой буквы (за исключениями, которые в рамках перевода наверняка не будут применимы)
   * В глаголах повелительного наклонения обращаемся на «ты»: _«Don't Look Down»_ - _«Не смотри вниз»_
@@ -21,21 +22,24 @@
   * В ARR есть квесты, которые были переделаны с целью укорочения сюжетной линии. У таких квестов есть два файла: старый и новый. Старый стал содержать в себе строки в духе _«Этот квест был переделан, откажитесь и возьмите его ещё раз»_. Новый является непосредственно переделанным квестом.
 
 # 2.0 - A Realm Reborn
+
 * Субтитры к вступительному ролику + Субтитры видения персонажа – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-000-manfst000_00083/)
+
 ### Гридания / Gridania
+
 * Пролог
-	* Новый авантюрист – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-000-manfst000_00083/)
-	* Авантюрист, переживший 1.0 – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manfst050_00540/)
-	* [Перед первым квестом](https://host6450.hnt.ru/projects/ffxiv-translation/opening-openinggridania/)
-	* Coming to Gridania (Название / Квест)
+  * Новый авантюрист – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-000-manfst000_00083/)
+  * Авантюрист, переживший 1.0 – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manfst050_00540/)
+  * [Перед первым квестом](https://host6450.hnt.ru/projects/ffxiv-translation/opening-openinggridania/)
+  * Coming to Gridania ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=b48d80064ef37b43) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-000-manfst001_00039/))
 * Close to Home ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=b18c4ba96f14ad9c&sort_by=timestamp)):
-	* Копейщик – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-000-manfst002_00085/)
-		* \+ [Квест класса 1-го ур.](https://github.com/endervad/ffxiv_translation/wiki/Квесты-классов-и-профессий)
-	* Лучник – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-manfst003_00123/)
-		* \+ [Квест класса 1-го ур.](https://github.com/endervad/ffxiv_translation/wiki/Квесты-классов-и-профессий)
-	* Элементалист – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-manfst004_00124/)
-		* \+ [Квест класса 1-го ур.](https://github.com/endervad/ffxiv_translation/wiki/Квесты-классов-и-профессий)
-	* (Побочный квест) (Название / Квест)
+  * Копейщик – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-000-manfst002_00085/)
+    * \+ [Квест класса 1-го ур.](https://github.com/endervad/ffxiv_translation/wiki/Квесты-классов-и-профессий)
+  * Лучник – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-manfst003_00123/)
+    * \+ [Квест класса 1-го ур.](https://github.com/endervad/ffxiv_translation/wiki/Квесты-классов-и-профессий)
+  * Элементалист – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-manfst004_00124/)
+    * \+ [Квест класса 1-го ур.](https://github.com/endervad/ffxiv_translation/wiki/Квесты-классов-и-профессий)
+  * A Good Adventurer Is Hard to Find ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=e2de42f9a5d43df1) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-000-subfst010_00001/))
 * To the Bannock ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=d77691d2ea2f1413&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-000-subfst005_00028/))
 * Passing Muster ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=dc26ffe05358cbf4&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-002-subfst045_00201/))
 * Chasing Shadows ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=3161a07eb32c9d0c&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-004-manfst005_00445/))
@@ -58,18 +62,20 @@
 * Renewing the Covenant ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=494b95e4a1406ed5&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-004-manfst009_00449/))
 * The Gridanian Envoy ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=675e64212edf720f&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manfst200_00507/))
 * Call of the Sea ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7966a8c539c8a33b&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-subfst102_00673/))
+
 ### Лимса Ломинса / Limsa Lominsa
+
 * Пролог
-	* Новый авантюрист – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-mansea000_00541/)
-	* Авантюрист, переживший 1.0 – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-mansea050_00542/)
-	* [Перед первым квестом](https://host6450.hnt.ru/projects/ffxiv-translation/opening-openinglimsalominsa/)
-	* Coming to Limsa Lominsa ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=4cff6c1b9a8cb0e6&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-mansea001_00107/))
+  * Новый авантюрист – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-mansea000_00541/)
+  * Авантюрист, переживший 1.0 – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-mansea050_00542/)
+  * [Перед первым квестом](https://host6450.hnt.ru/projects/ffxiv-translation/opening-openinglimsalominsa/)
+  * Coming to Limsa Lominsa ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=4cff6c1b9a8cb0e6&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-mansea001_00107/))
 * Close to Home ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=b18c4ba96f14ad9c&sort_by=timestamp)):
-	* Мародёр – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-mansea002_00108/)
-		* \+ [Квест класса 1-го ур.](https://github.com/endervad/ffxiv_translation/wiki/Квесты-классов-и-профессий)
-	* Арканист – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-mansea003_00109/)
-		* \+ [Квест класса 1-го ур.](https://github.com/endervad/ffxiv_translation/wiki/Квесты-классов-и-профессий)
-	* Making a Name ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=c594dc980199cbc0&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-subsea001_00111/))
+  * Мародёр – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-mansea002_00108/)
+    * \+ [Квест класса 1-го ур.](https://github.com/endervad/ffxiv_translation/wiki/Квесты-классов-и-профессий)
+  * Арканист – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-mansea003_00109/)
+    * \+ [Квест класса 1-го ур.](https://github.com/endervad/ffxiv_translation/wiki/Квесты-классов-и-профессий)
+  * Making a Name ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=c594dc980199cbc0&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-subsea001_00111/))
 * On to Summerford ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7d7db14cc326d98&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-004-subsea050_00462/))
 * Dressed to Call ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=a258c6167afeac31&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-004-subsea051_00463/))
 * Lurkers in the Grotto ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=11341a1cfb0da0d9&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-mansea005_00543/))
@@ -92,20 +98,21 @@
 * A Mizzenmast Repast ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=94ba2002331f0c87&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-mansea009_00545/))
 * The Lominsan Envoy ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=361b0fafcf6141d7&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-mansea200_00546/))
 * Call of the Sea ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7966a8c539c8a33b&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-subfst102_00673/))
+
 ### Уль'да / Ul'dah
+
 * Пролог
-	* Новый авантюрист – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil000_00548/)
-	* Авантюрист, переживший 1.0 – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil050_00549/)
-	* [Перед первым квестом](https://host6450.hnt.ru/projects/ffxiv-translation/opening-openinguldah/)
-	* Coming to Ul'dah (Название / Квест)
+  * Новый авантюрист – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil000_00548/)
+  * Авантюрист, переживший 1.0 – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil050_00549/)
+  * [Перед первым квестом](https://host6450.hnt.ru/projects/ffxiv-translation/opening-openinguldah/)
+  * Coming to Ul'dah ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=3d33515ab4b6ef1) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil001_00594/))
 * Close to Home ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=b18c4ba96f14ad9c&sort_by=timestamp)):
-	* Гладиатор – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil002_00568/)
-		* \+ [Квест класса 1-го ур.](https://github.com/endervad/ffxiv_translation/wiki/Квесты-классов-и-профессий)
-	* Борец – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil003_00569/)
-		* \+ [Квест класса 1-го ур.](https://github.com/endervad/ffxiv_translation/wiki/Квесты-классов-и-профессий)
-	* Оккультист – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil004_00570/)
-		* \+ [Квест класса 1-го ур.](https://github.com/endervad/ffxiv_translation/wiki/Квесты-классов-и-профессий)
-	* (Побочный квест) (Название / Квест)
+  * Гладиатор – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil002_00568/)
+    * \+ [Квест класса 1-го ур.](https://github.com/endervad/ffxiv_translation/wiki/Квесты-классов-и-профессий)
+  * Борец – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil003_00569/)
+    * \+ [Квест класса 1-го ур.](https://github.com/endervad/ffxiv_translation/wiki/Квесты-классов-и-профессий)
+  * Оккультист – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil004_00570/)
+    * \+ [Квест класса 1-го ур.](https://github.com/endervad/ffxiv_translation/wiki/Квесты-классов-и-профессий)
 * We Must Rebuild ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=ef45376ae2dfc11b&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-subwil027_00595/))
 * Nothing to See Here ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=d1bcc29dff9536e5&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-subwil025_00671/))
 * Underneath the Sultantree ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=9836120e27926507&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil005_00550/))
@@ -129,7 +136,9 @@
 * A Royal Reception ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=2daa4bbe80fdf944&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil009_00552/))
 * The Ul'dahn Envoy ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=aa6af837f243bd4d&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil200_00528/))
 * Call of the Sea ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7966a8c539c8a33b&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-subwil141_00674/))
+
 ### Общие
+
 * It's Probably Pirates ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=e402f09a73449ff7&sort_by=timestamp) / [Старый квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-manfst203_00675/) / [Новый квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-002-mansea203_00245/))
 * Call of the Forest ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=8f27f833d2b77433&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-subsea150_00676/))
 * Fire in the Gloom ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=3897544650001868&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-manfst204_00677/))
@@ -146,16 +155,24 @@
 * Life, Materia and Everything ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=248c81c204aa7e1a&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-002-manfst208_00272/))
 * Lord of the Inferno ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=e365d8397ba02a53&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-003-manfst209_00343/))
 * A Hero in the Making ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=c76309bdaa8e67ac&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manfst300_00511/))
+
 ### Выбор Великой Компании / Grand Company - Twin Adder
+
 * The Company You Keep ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=419c2e52bce16fe&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-manfst302_00680/))
 * Wood's Will Be Done ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=68ef7e3910014f89&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-manfst303_00683/))
+
 ### Выбор Великой Компании / Grand Company - Maelstrom
+
 * The Company You Keep ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=419c2e52bce16fe&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-mansea302_00681/))
 * Till Sea Swallows All ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=a0c4e902c46dd658&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-mansea303_00684/))
+
 ### Выбор Великой Компании / Grand Company - Immortal Flames
+
 * The Company You Keep ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=419c2e52bce16fe&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-manwil302_00682/))
 * For Coin and Country ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=f729eef3edaa3875&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-manwil303_00685/))
+
 ### Общие
+
 * Sylph-management ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=e0fbc75bc6842066&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manfst304_00513/))
 * We Come in Peace ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=9577751c64e4e836&sort_by=timestamp) / [Старый квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-007-gaiusa002_00708/) / [Новый квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-038-xxausa002_03856/))
 * Sylphic Studies ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=ee6bdde4e6d3cf9c&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-007-gaiusa003_00709/))
@@ -275,7 +292,9 @@
 * Hearts on Fire ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=9042871f133dafd7&sort_by=timestamp) / Квест)
 * Rock the Castrum ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=f8583a6b28f8ccf3&sort_by=timestamp) / Квест)
 * The Ultimate Weapon ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/en/?checksum=ebed53f85440d847&sort_by=timestamp) / Квест)
+
 ## 2.1 - A Realm Awoken
+
 * The Price of Principles (Название / Квест)
 * Moving On (Название / Квест)
 * All Things in Time (Название / Квест)
@@ -286,7 +305,9 @@
 * On the Properties of Primals (Название / Квест)
 * The Gifted (Название / Квест)
 * Build on the Stone (Название / Квест)
+
 ## 2.2 - Through the Maelstrom
+
 * Still Waters (Название / Квест)
 * A Final Temptation (Название / Квест)
 * The Mother of Exiles (Название / Квест)
@@ -301,7 +322,9 @@
 * Lord of the Whorl (Название / Квест)
 * When Yugiri Met the Fraternity (Название / Квест)
 * Through the Maelstrom (Название / Квест)
+
 ## 2.3 - Defenders of Eorzea
+
 * The Great Divide (Название / Квест)
 * Desperate Times (Название / Квест)
 * Shock and Awe (Название / Квест)
@@ -316,7 +339,9 @@
 * Heretical Harassment (Название / Квест)
 * When the Cold Sets In (Название / Квест)
 * Brave New Companions (Название / Квест)
+
 ## 2.4 - Dreams of Ice
+
 * Traitor in the Midst (Название / Квест)
 * Back and Fourth (Название / Квест)
 * Coming to Terms (Название / Квест)
@@ -335,8 +360,11 @@
 * Eyes Unclouded (Название / Квест)
 * The Reason Roaille (Название / Квест)
 * Let Us Cling Together (Название / Квест)
+
 ## 2.5 - Before the Fall
+
 ### Часть 1
+
 * Good Intentions (Название / Квест)
 * Bait and Switch (Название / Квест)
 * Best Laid Schemes (Название / Квест)
@@ -345,7 +373,9 @@
 * On the Counteroffensive (Название / Квест)
 * An Uninvited Ascian (Название / Квест)
 * In Memory of Moenbryda (Название / Квест)
+
 ### Часть 2
+
 * Mask of Grief (Название / Квест)
 * Defenders for Ishgard (Название / Квест)
 * The Wyrm's Roar (Название / Квест)
@@ -362,11 +392,15 @@
 * Come, but Not Gone (Название / Квест)
 * The Parting Glass (Название / Квест)
 * Before the Dawn (Название / Квест)
+
 # 3.0 - Heavensward
+
 * Coming to Ishgard (Название / Квест)
 * Taking in the Sights (Название / Квест)
 * The Better Half (Название / Квест)
+
 ### Цепочка квестов от Artoirel
+
 * Over the Wall (Название / Квест)
 * Work in Progress (Название / Квест)
 * The First and Foremost (Название / Квест)
@@ -374,7 +408,9 @@
 * Reconnaissance Lost (Название / Квест)
 * At the End of Our Hope (Название / Квест)
 * Knights Be Not Proud (Название / Квест)
+
 ### Цепочка квестов от Emmanellain
+
 * Onwards and Upwards (Название / Квест)
 * An Indispensable Ally (Название / Квест)
 * Meeting the Neighbors (Название / Квест)
@@ -382,7 +418,9 @@
 * Hope Springs Eternal (Название / Квест)
 * A Series of Unfortunate Events (Название / Квест)
 * A Reward Long in Coming (Название / Квест)
+
 ### Продолжение
+
 * Divine Intervention (Название / Квест)
 * Disclosure (Название / Квест)
 * Flame General Affairs (Название / Квест)
@@ -460,7 +498,9 @@
 * Close Encounters of the VIth Kind (Название / Квест)
 * Fetters of Lament (Название / Квест)
 * Heavensward (Название / Квест)
+
 ## 3.1 - As Goes Light, So Goes Darkness
+
 * An Uncertain Future (Название / Квест)
 * Breaking the Cycle (Название / Квест)
 * Another Time, Another Place (Название / Квест)
@@ -469,7 +509,9 @@
 * Dreams of the Lost (Название / Квест)
 * Against the Dying of the Light (Название / Квест)
 * As Goes Light, So Goes Darkness (Название / Квест)
+
 ## 3.2 - Gears of the Change
+
 * As It Once Was (Название / Квест)
 * The Word of the Mother (Название / Квест)
 * This War of Ours (Название / Квест)
@@ -481,14 +523,18 @@
 * A Spectacle for the Ages (Название / Квест)
 * For Those We Can Yet Save (Название / Квест)
 * Causes and Costs (Название / Квест)
+
 ## 3.3 - Revenge of the Horde
+
 * The Man Within (Название / Квест)
 * An Ally for Ishgard (Название / Квест)
 * Winning Over the Wyrm (Название / Квест)
 * An End to the Song (Название / Квест)
 * Heroes of the Hour (Название / Квест)
 * Litany of Peace (Название / Квест)
+
 ## 3.4 - Soul Surrender
+
 * Promises Kept (Название / Квест)
 * Shadows of the First (Название / Квест)
 * Two Sides of a Coin (Название / Квест)
@@ -499,30 +545,41 @@
 * Honorable Heroes (Название / Квест)
 * One Life for One World (Название / Квест)
 * An Ending to Mark a New Beginning (Название / Квест)
+
 ## 3.5 - The Far Edge of Fate
+
 ### Часть 1
+
 * Tidings from Gyr Abania (Название / Квест)
 * An Envoy for Ishgard (Название / Квест)
 * An Allied Decision (Название / Квест)
 * Griffin, Griffin on the Wall (Название / Квест)
 * Louisoix's Finest Student (Название / Квест)
+
 ### Часть 2
+
 * The Obvious Solution (Название / Квест)
 * The Greater Obeisance (Название / Квест)
 * Fly Free, My Pretty (Название / Квест)
 * The Far Edge of Fate (Название / Квест)
+
 # 4.0 - Stormblood
+
 * Beyond the Great Wall (Название / Квест)
 * Lyse Takes the Lead (Название / Квест)
 * The Promise of a New Beginning (Название / Квест)
 * A Haven for the Bold (Название / Квест)
 * A Bargain Struck (Название / Квест)
+
 ### Цепочка квестов от M'naago
+
 * A Friend of a Friend in Need (Название / Квест)
 * Signed, Sealed, to Be Delivered (Название / Квест)
 * Best Served with Cold Steel (Название / Квест)
 * Let Fill Your Hearts with Pride (Название / Квест)
+
 ### Цепочка квестов от Meffrid
+
 * A Familiar Face Forgotten (Название / Квест)
 * The Prodigal Daughter (Название / Квест)
 * Hard Country (Название / Квест)
@@ -531,7 +588,9 @@
 * The Color of Angry Qiqirn (Название / Квест)
 * The Black Wolf's Pups (Название / Квест)
 * Homeward Bound (Название / Квест)
+
 ### Продолжение
+
 * Where Men Go as One (Название / Квест)
 * Future Rust, Future Dust (Название / Квест)
 * A Dash of Green (Название / Квест)
@@ -637,7 +696,9 @@
 * The Legacy of Our Fathers (Название / Квест)
 * The Measure of His Reach (Название / Квест)
 * Stormblood (Название / Квест)
+
 ## 4.1 - The Legend Returns
+
 * Arenvald's Adventure (Название / Квест)
 * The Darkness Below (Название / Квест)
 * The Mad King's Trove (Название / Квест)
@@ -649,7 +710,9 @@
 * Securing the Saltery (Название / Квест)
 * A Blissful Arrival (Название / Квест)
 * Return of the Bull (Название / Квест)
+
 ## 4.2 - Rise of a New Sun
+
 * Tidings from the East (Название / Квест)
 * The Sword in the Store (Название / Квест)
 * Hope on the Waves (Название / Квест)
@@ -658,7 +721,9 @@
 * His Forgotten Home (Название / Квест)
 * A Guilty Conscience (Название / Квест)
 * Rise of a New Sun (Название / Квест)
+
 ## 4.3 - Under the Moonlight
+
 * Gosetsu and Tsuyu (Название / Квест)
 * Gone Like the Morning Dew (Название / Квест)
 * Fruits of Her Labor (Название / Квест)
@@ -666,7 +731,9 @@
 * The Primary Agreement (Название / Квест)
 * Under the Moonlight (Название / Квест)
 * Emissary of the Dawn (Название / Квест)
+
 ## 4.4 - Prelude in Violet
+
 * Sisterly Act (Название / Квест)
 * Feel the Burn (Название / Квест)
 * Shadows in the Empire (Название / Квест)
@@ -674,23 +741,32 @@
 * The Will of the Moon (Название / Квест)
 * The Call (Название / Квест)
 * Prelude in Violet (Название / Квест)
+
 ## 4.5 - A Requiem for Heroes
+
 ### Часть 1
+
 * Soul Searching (Название / Квест)
 * A Defector's Tidings (Название / Квест)
 * Seiryu's Wall (Название / Квест)
 * Parley on the Front Lines (Название / Квест)
 * The Face of War (Название / Квест)
+
 ### Часть 2
+
 * A Brief Reprieve (Название / Квест)
 * A Requiem for Heroes (Название / Квест)
+
 # 5.0 - Shadowbringers
+
 * The Syrcus Trench (Название / Квест)
 * City of the First (Название / Квест)
 * Travelers of Norvrandt (Название / Квест)
 * In Search of Alphinaud (Название / Квест)
 * In Search of Alisaie (Название / Квест)
+
 ### Цепочка квестов Альфино / Alphinaud
+
 * A Still Tide (Название / Квест)
 * Open Arms, Closed Gate (Название / Квест)
 * A Fickle Existence (Название / Квест)
@@ -699,7 +775,9 @@
 * A Taste of Honey (Название / Квест)
 * A Blessed Instrument (Название / Квест)
 * Emergent Splendor (Название / Квест)
+
 ### Цепочка квестов Ализэ / Alisaie
+
 * City of the Mord (Название / Квест)
 * Working Off the Meal (Название / Квест)
 * A Desert Crossing (Название / Квест)
@@ -708,7 +786,9 @@
 * A Purchase of Fruit (Название / Квест)
 * The Time Left to Us (Название / Квест)
 * Tears on the Sand (Название / Квест)
+
 ### Продолжение
+
 * The Lightwardens (Название / Квест)
 * Warrior of Darkness (Название / Квест)
 * An Unwelcome Guest (Название / Квест)
@@ -794,7 +874,9 @@
 * The End of a World (Название / Квест)
 * A Greater Purpose (Название / Квест)
 * Shadowbringers (Название / Квест)
+
 ## 5.1 - Vows of Virtue, Deeds of Cruelty
+
 * Shaken Resolve (Название / Квест)
 * A Grand Adventure (Название / Квест)
 * A Welcome Guest (Название / Квест)
@@ -805,7 +887,9 @@
 * Finding Good Help (Название / Квест)
 * Moving Forward (Название / Квест)
 * Vows of Virtue, Deeds of Cruelty (Название / Квест)
+
 ## 5.2 - Echoes of a Fallen Start
+
 * Old Enemies, New Threats (Название / Квест)
 * The Way Home (Название / Квест)
 * Seeking Counsel (Название / Квест)
@@ -816,7 +900,9 @@
 * A Whale's Tale (Название / Квест)
 * Beneath the Surface (Название / Квест)
 * Echoes of a Fallen Star (Название / Квест)
+
 ## 5.3 - Reflections in Crystal
+
 * In the Name of the Light (Название / Квест)
 * Heroic Dreams (Название / Квест)
 * Fraying Threads (Название / Квест)
@@ -829,7 +915,9 @@
 * The Journey Continues (Название / Квест)
 * Unto the Morrow (Название / Квест)
 * Reflections in Crystal (Название / Квест)
+
 ## 5.4 - Future Rewritten
+
 * Alisaie's Quest (Название / Квест)
 * The Wisdom of Allag (Название / Квест)
 * Reviving the Legacy (Название / Квест)
@@ -840,22 +928,31 @@
 * On Rough Seas (Название / Квест)
 * The Great Ship Vylbrand (Название / Квест)
 * Futures Rewritten (Название / Квест)
+
 ## 5.5 - Death Unto Dawn
+
 ### Часть 1
+
 * Unto the Breach 		
 * Here Be Dragons (Название / Квест)
 * Righteous Indignation 		
 * For Vengeance (Название / Квест)
 * The Flames of War (Название / Квест)
 * When the Dust Settles (Название / Квест)
+
 ### Часть 2
+
 * The Company We Keep (Название / Квест)
 * On Official Business (Название / Квест)
 * Death Unto Dawn (Название / Квест)
+
 # 6.0 - Endwalker
+
 * The Next Ship to Sail (Название / Квест)
 * Old Sharlayan, New to You (Название / Квест)
+
 ### Цепочка квестов в Шарлаяне / Sharlayan
+
 * Hitting the Books (Название / Квест)
 * A Seat at the Last Stand (Название / Квест)
 * A Labyrinthine Descent (Название / Квест)
@@ -865,7 +962,9 @@
 * The Full Report, Warts and All (Название / Квест)
 * A Guide of Sorts (Название / Квест)
 * Estate Visitor (Название / Квест)
+
 ### Цепочка квестов в Тавнэйре / Thavnair
+
 * For Thavnair Bound (Название / Квест)
 * On Low Tide (Название / Квест)
 * A Fisherman’s Friend (Название / Квест)
@@ -875,7 +974,9 @@
 * A Boy’s Errand (Название / Квест)
 * Tipping the Scale (Название / Квест)
 * The Satrap of Radz-at-Han (Название / Квест)
+
 ### Продолжение
+
 * In the Dark of the Tower (Название / Квест)
 * The Jewel of Thavnair (Название / Квест)
 * The Color of Joy (Название / Квест)
@@ -964,5 +1065,7 @@
 * Forge Ahead (Название / Квест)
 * You’re Not Alone (Название / Квест)
 * Endwalker (Название / Квест)
+
 ## 6.1 - Newfound Adventure
+
 To be released...
