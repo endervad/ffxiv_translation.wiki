@@ -27,10 +27,15 @@
 	* Новый авантюрист – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-000-manfst000_00083/)
 	* Авантюрист, переживший 1.0 – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manfst050_00540/)
 	* [Перед первым квестом](https://host6450.hnt.ru/projects/ffxiv-translation/opening-openinggridania/)
+	* Coming to Gridania (Название / Квест)
 * Close to Home ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=b18c4ba96f14ad9c&sort_by=timestamp)):
 	* Копейщик – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-000-manfst002_00085/)
+		* \+ Квест класса
 	* Лучник – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-manfst003_00123/)
+		* \+ Квест класса
 	* Элементалист – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-manfst004_00124/)
+		* \+ Квест класса
+	* (Побочный квест) (Название / Квест)
 * To the Bannock ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=d77691d2ea2f1413&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-000-subfst005_00028/))
 * Passing Muster ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=dc26ffe05358cbf4&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-002-subfst045_00201/))
 * Chasing Shadows ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=3161a07eb32c9d0c&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-004-manfst005_00445/))
@@ -58,9 +63,13 @@
 	* Новый авантюрист – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-mansea000_00541/)
 	* Авантюрист, переживший 1.0 – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-mansea050_00542/)
 	* [Перед первым квестом](https://host6450.hnt.ru/projects/ffxiv-translation/opening-openinglimsalominsa/)
+	* Coming to Limsa Lominsa ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=4cff6c1b9a8cb0e6&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-mansea001_00107/))
 * Close to Home ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=b18c4ba96f14ad9c&sort_by=timestamp)):
 	* Мародёр – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-mansea002_00108/)
+		* \+ Квест класса
 	* Арканист – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-mansea003_00109/)
+		* \+ Квест класса
+	* Making a Name ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=c594dc980199cbc0&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-001-subsea001_00111/))
 * On to Summerford ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7d7db14cc326d98&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-004-subsea050_00462/))
 * Dressed to Call ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=a258c6167afeac31&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-004-subsea051_00463/))
 * Lurkers in the Grotto ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=11341a1cfb0da0d9&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-mansea005_00543/))
@@ -88,10 +97,15 @@
 	* Новый авантюрист – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil000_00548/)
 	* Авантюрист, переживший 1.0 – [Кат-сцена](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil050_00549/)
 	* [Перед первым квестом](https://host6450.hnt.ru/projects/ffxiv-translation/opening-openinguldah/)
+	* Coming to Ul'dah (Название / Квест)
 * Close to Home ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=b18c4ba96f14ad9c&sort_by=timestamp)):
 	* Гладиатор – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil002_00568/)
+		* \+ Квест класса
 	* Борец – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil003_00569/)
+		* \+ Квест класса
 	* Оккультист – [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil004_00570/)
+		* \+ Квест класса
+	* (Побочный квест) (Название / Квест)
 * We Must Rebuild ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=ef45376ae2dfc11b&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-subwil027_00595/))
 * Nothing to See Here ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=d1bcc29dff9536e5&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-subwil025_00671/))
 * Underneath the Sultantree ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=9836120e27926507&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil005_00550/))
