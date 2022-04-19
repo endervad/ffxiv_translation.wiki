@@ -187,7 +187,7 @@
 * [emotetransient](https://host6450.hnt.ru/projects/ffxiv-translation/emotetransient) - Эмоции: Описания - Неактуально, не трогаем
 * [enpcresident](https://host6450.hnt.ru/projects/ffxiv-translation/enpcresident/) - Имена _всех_ дружеских NPC
   1. Ед. число (отображается над головами)
-  2. Мн. число
+  2. Мн. число (ед. число, если имя)
   3. Титул (отображается под именем, если есть)
 * [eobjname](https://host6450.hnt.ru/projects/ffxiv-translation/eobjname/) - Названия большинства объектов на поле
   1. Ед. число (отображается над объектами в поле)
