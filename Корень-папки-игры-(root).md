@@ -53,6 +53,8 @@
 * [bgcarmyaction](https://host6450.hnt.ru/projects/ffxiv-translation/bgcarmyaction/) - Великие Компании / Grand Companies - Отряд: Приказы - Названия
 * [bgcarmyactiontransient](https://host6450.hnt.ru/projects/ffxiv-translation/bgcarmyactiontransient/) - Отряд Великой Компании / Grand Company: Приказы - Описания
 * [bnpcname](https://host6450.hnt.ru/projects/ffxiv-translation/bnpcname/) - Имена _всех_ вражеских NPC
+  1. Ед. число (с большой буквы для русского языка)
+  2. Мн. число, род. падеж - "Много (кого?) гоббулей"
 * [buddyaction](https://host6450.hnt.ru/projects/ffxiv-translation/buddyaction/) - Чокобо: Команды
   1. Название
   2. Описание
@@ -187,7 +189,7 @@
 * [emotetransient](https://host6450.hnt.ru/projects/ffxiv-translation/emotetransient) - Эмоции: Описания - Неактуально, не трогаем
 * [enpcresident](https://host6450.hnt.ru/projects/ffxiv-translation/enpcresident/) - Имена _всех_ дружеских NPC
   1. Ед. число (отображается над головами)
-  2. Мн. число (ед. число, если имя)
+  2. Мн. число, род. падеж - "много (кого?) торговцев"; Если это имя, то ед. число
   3. Титул (отображается под именем, если есть)
 * [eobjname](https://host6450.hnt.ru/projects/ffxiv-translation/eobjname/) - Названия большинства объектов на поле
   1. Ед. число (отображается над объектами в поле)
