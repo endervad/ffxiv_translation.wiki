@@ -273,10 +273,10 @@
   2. Строки прогресса миссии, отображающиеся под "Информацией о миссии"
   3. Фразы NPC во время миссий - как союзных, так и вражеских. Не путать с маленькими облачками над головами NPC - это в [balloon](https://host6450.hnt.ru/projects/ffxiv-translation/balloon/)
 * [item](https://host6450.hnt.ru/projects/ffxiv-translation/item/) - Предметы
-  1. Ед. число
-  2. Мн. число
+  1. Ед. число (с маленькой буквы)
+  2. Мн. число, род. падеж - "много (чего?) кристаллов)"
   3. Описание
-  4. Название в интерфейсе
+  4. Название в интерфейсе (с большой буквы)
 * [itemsearchcategory](https://host6450.hnt.ru/projects/ffxiv-translation/itemsearchcategory/) - Предметы: Названия их категорий при поиске
 * [itemuicategory](https://host6450.hnt.ru/projects/ffxiv-translation/itemuicategory/) - Предметы: Названия их категорий (в окне предмета под его иконкой)
 * [lobby](https://host6450.hnt.ru/projects/ffxiv-translation/lobby/) - Интерфейс: Главный экран, выбор и редактор персонажа. Колонки не имеют чёткой тематики
