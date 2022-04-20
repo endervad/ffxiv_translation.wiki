@@ -16,7 +16,7 @@
 * [adventure](https://host6450.hnt.ru/projects/ffxiv-translation/adventure/) - ???
 * [aetheryte](https://host6450.hnt.ru/projects/ffxiv-translation/aetheryte/) - Названия больших эфиритов в поселениях (не уверен) и маленьких в городах (эфирнет).
    1. Ед. число
-   2. Мн. число
+   2. Мн. число, род. падеж
    3. Предположительно идентификатор для игры, **не трогать**.
 * [airshipexplorationlog](https://host6450.hnt.ru/projects/ffxiv-translation/airshipexplorationlog/) - Вольная компания / Free company - Воздушное судно: Строки отчёта после исследования
 * [airshipexplorationparamtype](https://host6450.hnt.ru/projects/ffxiv-translation/airshipexplorationparamtype/) - Вольная компания / Free company - Воздушное судно: Названия параметров
@@ -60,7 +60,7 @@
   2. Описание
 * [buddyequip](https://host6450.hnt.ru/projects/ffxiv-translation/buddyequip/) - Чокобо: Бардинги
   1. Ед. число
-  2. Мн. число
+  2. Мн. число, род. падеж
   3. Название в интерфейсе
 * [charamakename](https://host6450.hnt.ru/projects/ffxiv-translation/charamakename/) - База возможных предлагаемых имён персонажа, не трогаем
 * [charamaketype](https://host6450.hnt.ru/projects/ffxiv-translation/charamaketype/) - Пустой файл
@@ -85,7 +85,7 @@
 * [colosseummatchrank](https://host6450.hnt.ru/projects/ffxiv-translation/colosseummatchrank/) - ??? Ранг в Колизее?
 * [companion](https://host6450.hnt.ru/projects/ffxiv-translation/companion/) - Миньоны: Названия
   1. Ед. число
-  2. Мн. число
+  2. Мн. число, род. падеж
 * [companionmove](https://host6450.hnt.ru/projects/ffxiv-translation/companionmove/) - Миньоны: Поведение
 * [companiontransient](https://host6450.hnt.ru/projects/ffxiv-translation/companiontransient/) - Миньоны
   1. Описание действия, призывающего миньона
@@ -141,18 +141,18 @@
 * [deepdungeon](https://host6450.hnt.ru/projects/ffxiv-translation/deepdungeon/) - Глубокие подземелья: Названия
 * [deepdungeonequipment](https://host6450.hnt.ru/projects/ffxiv-translation/deepdungeonequipment/) - Глубокие подземелья: Экипировка
   1. Ед. число
-  2. Мн. число
+  2. Мн. число, род. падеж
   3. Название в интерфейсе
   4. Описание
 * [deepdungeonflooreffectui](https://host6450.hnt.ru/projects/ffxiv-translation/deepdungeonflooreffectui/) - Глубокие подземелья: Эффекты этажа / Аура (ещё не переводилось, но мне понравилось французское название)
 * [deepdungeonitem](https://host6450.hnt.ru/projects/ffxiv-translation/deepdungeonitem/) - Глубокие подземелья: Предметы
   1. Ед. число
-  2. Мн. число
+  2. Мн. число, род. падеж
   3. Название в интерфейсе
   4. Описание
 * [deepdungeonmagicstone](https://host6450.hnt.ru/projects/ffxiv-translation/deepdungeonmagicstone/) - Глубокие подземелья: Magicite
   1. Ед. число
-  2. Мн. число
+  2. Мн. число, род. падеж
   3. Название в интерфейсе
   4. Описание
 * [defaulttalk](https://host6450.hnt.ru/projects/ffxiv-translation/defaulttalk/) - Внесюжетные реплики NPC при разговоре с ними
@@ -193,14 +193,14 @@
   3. Титул (отображается под именем, если есть)
 * [eobjname](https://host6450.hnt.ru/projects/ffxiv-translation/eobjname/) - Названия большинства объектов на поле
   1. Ед. число (отображается над объектами в поле)
-  2. Мн. число
+  2. Мн. число, род. падеж
 * [error](https://host6450.hnt.ru/projects/ffxiv-translation/error/) - Сообщения ошибок клиента игры
 * [eurekaaetheritem](https://host6450.hnt.ru/projects/ffxiv-translation/eurekaaetheritem/) - Эврика / Eureka: Предметы - Названия
 * [eurekamagiciteitemtype](https://host6450.hnt.ru/projects/ffxiv-translation/eurekamagiciteitemtype/) - Эврика / Eureka: Магицит - Типы
 * [eventaction](https://host6450.hnt.ru/projects/ffxiv-translation/eventaction/) - Действия: Строка каста при взаимодействии с чем-либо
-* [eventitem](https://host6450.hnt.ru/projects/ffxiv-translation/eventitem/) - Ключевые предметы
+* [eventitem](https://host6450.hnt.ru/projects/ffxiv-translation/eventitem/) - Важные предметы
   1. Ед. число
-  2. Мн. число
+  2. Мн. число, род. падеж
   3. Название в интерфейсе
 * [eventitemcategory](https://host6450.hnt.ru/projects/ffxiv-translation/eventitemcategory/) - Ключевые предметы: Категории
 * [eventitemhelp](https://host6450.hnt.ru/projects/ffxiv-translation/eventitemhelp/) - Ключевые предметы: Описания
@@ -223,7 +223,7 @@
 * [gatheringpointbonustype](https://host6450.hnt.ru/projects/ffxiv-translation/gatheringpointbonustype/) - Собирательство: Строки непосредственно бонусов
 * [gatheringpointname](https://host6450.hnt.ru/projects/ffxiv-translation/gatheringpointname/) - Собирательство: Названия точек собирательства
   1. Ед. число (отображается над точками в поле)
-  2. Мн. число
+  2. Мн. число, род. падеж
 
 Далее идут несколько файлов со званиями в Великих Компаниях / Grand Companies. Они имеют одинаковую структуру, указанную ниже после ссылок.
 * [gcrankgridaniamaletext](https://host6450.hnt.ru/projects/ffxiv-translation/gcrankgridaniamaletext/) Орден Двойного Змея / Order of the Twin Adder: Мужские звания
@@ -233,7 +233,7 @@
 * [gcrankuldahmaletext](https://host6450.hnt.ru/projects/ffxiv-translation/gcrankuldahmaletext/) - Бессмертное Пламя / Immortal Flames: Мужские звания
 * [gcrankuldahfemaletext](https://host6450.hnt.ru/projects/ffxiv-translation/gcrankuldahfemaletext/) - Бессмертное Пламя / Immortal Flames: Женские звания
   1. Ед. число (и везде используется; FR: краткое название)
-  2. Мн. число
+  2. Мн. число, род. падеж
   3. Сокращение (предположительно как минимум для использования в обращении к игроку)
   4. Не используем (FR: полное название; DE: здесь повторяется ед. число)
 
@@ -293,7 +293,7 @@
 * [monsternote](https://host6450.hnt.ru/projects/ffxiv-translation/monsternote/) - Охотничий журнал / Hunting Log: Названия записей
 * [mount](https://host6450.hnt.ru/projects/ffxiv-translation/mount/) - Транспорт
   1. Ед. число (используется как название)
-  2. Мн. число
+  2. Мн. число, род. падеж
 
   iii-v. ID звукового эффекта, не трогать
 * [mounttransient](https://host6450.hnt.ru/projects/ffxiv-translation/mounttransient/) - Транспорт
@@ -314,7 +314,7 @@
 * [orchestrioncategory](https://host6450.hnt.ru/projects/ffxiv-translation/orchestrioncategory/) - Оркестрион: Категории треков
 * [ornament](https://host6450.hnt.ru/projects/ffxiv-translation/ornament/) - Аксессуары (моды)
   1. Ед. число (используется как название)
-  2. Мн. число
+  2. Мн. число, род. падеж
 * [ornamenttransient](https://host6450.hnt.ru/projects/ffxiv-translation/ornamenttransient/) - Аксессуары (моды): Описания действия (при наведении курсора на иконку)
 * [partycontenttextdata](https://host6450.hnt.ru/projects/ffxiv-translation/partycontenttextdata/) - Диадема 1.0 (Убрано из игры)
 * [partycontenttransient](https://host6450.hnt.ru/projects/ffxiv-translation/partycontenttransient/) - Диадема 1.0 (Убрано из игры)
@@ -430,7 +430,7 @@
   2. Женский пол
 * [tripletriadcard](https://host6450.hnt.ru/projects/ffxiv-translation/tripletriadcard/) - Тройное Трио / Triple Triad: Карты
   1. Ед. число (используется как название)
-  2. Мн. число (в английском и японском тут 0)
+  2. Мн. число, род. падеж (в английском и японском тут 0)
   3. Описание
 * [tripletriadcardtype](https://host6450.hnt.ru/projects/ffxiv-translation/tripletriadcardtype/) - Тройное Трио / Triple Triad: Названия типов карт
 * [tripletriadcompetition](https://host6450.hnt.ru/projects/ffxiv-translation/tripletriadcompetition/) - Тройное Трио / Triple Triad: Названия турниров
