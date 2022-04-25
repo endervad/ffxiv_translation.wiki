@@ -199,9 +199,9 @@
 * [eurekamagiciteitemtype](https://host6450.hnt.ru/projects/ffxiv-translation/eurekamagiciteitemtype/) - Эврика / Eureka: Магицит - Типы
 * [eventaction](https://host6450.hnt.ru/projects/ffxiv-translation/eventaction/) - Действия: Строка каста при взаимодействии с чем-либо
 * [eventitem](https://host6450.hnt.ru/projects/ffxiv-translation/eventitem/) - Важные предметы
-  1. Ед. число
-  2. Мн. число, род. падеж
-  3. Название в интерфейсе
+  1. Ед. число (с маленькой буквы)
+  2. Мн. число, род. падеж - "много (чего?) кристаллов"
+  3. Название в интерфейсе (с большой буквы)
 * [eventitemcategory](https://host6450.hnt.ru/projects/ffxiv-translation/eventitemcategory/) - Ключевые предметы: Категории
 * [eventitemhelp](https://host6450.hnt.ru/projects/ffxiv-translation/eventitemhelp/) - Ключевые предметы: Описания
 * [eventvfx](https://host6450.hnt.ru/projects/ffxiv-translation/eventvfx/) - Групповое позирование: Названия экранных эффектов
@@ -274,7 +274,7 @@
   3. Фразы NPC во время миссий - как союзных, так и вражеских. Не путать с маленькими облачками над головами NPC - это в [balloon](https://host6450.hnt.ru/projects/ffxiv-translation/balloon/)
 * [item](https://host6450.hnt.ru/projects/ffxiv-translation/item/) - Предметы
   1. Ед. число (с маленькой буквы)
-  2. Мн. число, род. падеж - "много (чего?) кристаллов)"
+  2. Мн. число, род. падеж - "много (чего?) кристаллов"
   3. Описание
   4. Название в интерфейсе (с большой буквы)
 * [itemsearchcategory](https://host6450.hnt.ru/projects/ffxiv-translation/itemsearchcategory/) - Предметы: Названия их категорий при поиске
