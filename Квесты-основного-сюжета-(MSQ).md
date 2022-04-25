@@ -97,7 +97,7 @@
 * High Society ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=5d300a3160497f7f&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-mansea008_00690/))
 * A Mizzenmast Repast ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=94ba2002331f0c87&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-mansea009_00545/))
 * The Lominsan Envoy ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=361b0fafcf6141d7&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-mansea200_00546/))
-* Call of the Sea ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7966a8c539c8a33b&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-subfst102_00673/))
+* Call of the Sea ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7966a8c539c8a33b&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-subwil141_00674/))
 
 ### Уль'да / Ul'dah
 
@@ -135,7 +135,7 @@
 * A Matter of Tradition ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=1d8b82c9a8f07c59&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-manwil008_00641/))
 * A Royal Reception ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=2daa4bbe80fdf944&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil009_00552/))
 * The Ul'dahn Envoy ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=aa6af837f243bd4d&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manwil200_00528/))
-* Call of the Sea ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7966a8c539c8a33b&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-subwil141_00674/))
+* Call of the Sea ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7966a8c539c8a33b&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-subfst102_00673/))
 
 ### Общие
 
