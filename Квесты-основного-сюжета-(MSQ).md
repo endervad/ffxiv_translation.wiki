@@ -61,7 +61,7 @@
 * Festive Endeavors ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7a679da9a6fbca56&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-004-manfst008_00448/))
 * Renewing the Covenant ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=494b95e4a1406ed5&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-004-manfst009_00449/))
 * The Gridanian Envoy ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=675e64212edf720f&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manfst200_00507/))
-* Call of the Sea ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7966a8c539c8a33b&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-subfst102_00673/))
+* Call of the Sea ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=7966a8c539c8a33b&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-subwil141_00674/))
 
 ### Лимса Ломинса / Limsa Lominsa
 
