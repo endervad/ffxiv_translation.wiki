@@ -1,3 +1,4 @@
+
 Здесь будут приведены ссылки на файлы квестов основного сюжета (MSQ)
 
 **Внимание! Эта страница содержит названия всех квестов главного сюжета. Некоторые из них содержат в себе спойлеры.**
@@ -160,18 +161,22 @@
 
 * The Company You Keep ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=419c2e52bce16fe&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-manfst302_00680/))
 * Wood's Will Be Done ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=68ef7e3910014f89&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-manfst303_00683/))
+* My Little Chocobo (Twin Adder) ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/completejournal/ru/?checksum=d2ec465a6a95f96e) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-007-subfst120_00700/))
 
 ### Выбор Великой Компании / Grand Company - Maelstrom
 
 * The Company You Keep ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=419c2e52bce16fe&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-mansea302_00681/))
 * Till Sea Swallows All ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=a0c4e902c46dd658&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-mansea303_00684/))
+* My Little Chocobo (Maelstrom) ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/completejournal/ru/?checksum=7df0bcf34e2e3e38) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-007-subsea910_00701/))
 
 ### Выбор Великой Компании / Grand Company - Immortal Flames
 
 * The Company You Keep ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=419c2e52bce16fe&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-manwil302_00682/))
 * For Coin and Country ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=f729eef3edaa3875&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-006-manwil303_00685/))
+* My Little Chocobo (Immortal Flames) ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/completejournal/ru/?checksum=50c1776d2dd96351) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-007-subwil160_00702/))
 
 ### Общие
+#### (Цепочка сильфов)
 
 * Sylph-management ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=e0fbc75bc6842066&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manfst304_00513/))
 * We Come in Peace ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=9577751c64e4e836&sort_by=timestamp) / [Старый квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-007-gaiusa002_00708/) / [Новый квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-038-xxausa002_03856/))
@@ -193,6 +198,9 @@
 * A Simple Gift ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=3950b48dbaf6fb0&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-007-gaiusa401_00743/))
 * Believe in Your Sylph ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=5d1c142928496a2a&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-007-gaiusa402_00744/))
 * Back from the Wood ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=e1bb5bff6275c5fa&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-007-gaiusa404_00746/))
+
+#### (Цепочка Лахабреи и Леди Амандины)
+
 * Shadow of Darkness ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=93df556743c171ed&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-007-gaiusa405_00747/))
 * Highbridge Times ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=e67b54ef9c0b4998&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-007-gaiusa406_00748/))
 * Where There Is Smoke ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=2bbeadb23b231574&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-007-gaiusa504_00756/))
@@ -215,6 +223,9 @@
 * Power of Deduction ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=ad2432616ae4b860&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-007-gaiusa904_00799/))
 * Secret of the White Lily ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=b597e98aa8defb37&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-008-gaiusa905_00800/))
 * Skeletons in Her Closet ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=4e7289a1814f2fe4&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-008-gaiusa906_00801/))
+
+#### (Цепочка Титана)
+
 * Wrath of the Titan ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=8f6a47ca1273d068&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-005-manfst309_00516/))
 * Tales from the Tidus Slayer ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=6aa82401a9321c7e&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-008-gaiusb002_00809/))
 * Hungry Hungry Goobbues ([Название](https://host6450.hnt.ru/translate/ffxiv-translation/quests/ru/?checksum=1481c030965c6e9f&sort_by=timestamp) / [Квест](https://host6450.hnt.ru/projects/ffxiv-translation/quest-008-gaiusb003_00810/))
